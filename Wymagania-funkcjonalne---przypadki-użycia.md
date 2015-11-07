@@ -1,5 +1,5 @@
 # US 1
-**Jako: ** Niezarejestrowany użytkownik.
+*Jako: * Niezarejestrowany użytkownik.
 **Chcę: ** Zarejestrować się w serwisie.
 **Aby: ** Mieć możliwość logowania się potwierdzając swoją tożsamość.
 ## Warunki początkowe
