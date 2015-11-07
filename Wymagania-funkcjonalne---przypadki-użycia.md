@@ -1,14 +1,17 @@
-# US 1
-*Jako: * Niezarejestrowany użytkownik.
-**Chcę: ** Zarejestrować się w serwisie.
-**Aby: ** Mieć możliwość logowania się potwierdzając swoją tożsamość.
-## Warunki początkowe
+## US 1
+**Jako:**  Niezarejestrowany użytkownik.
+
+**Chcę:** Zarejestrować się w serwisie.
+
+**Aby:** Mieć możliwość logowania się potwierdzając swoją tożsamość.
+
+#### Warunki początkowe
 Użytkownik nie posiada zarejestrowanego konta w serwisie.
-## Częstotliwość wykonania
+#### Częstotliwość wykonania
 Użytkownik rejestruje koto tylko raz.
-## Wyzwalacz
+#### Wyzwalacz
 Kliknięcie przycisku do rejestracji nowego użytkownika.
-## Warunki końcowe
+#### Warunki końcowe
 W bazie danych systemu istnieje wpis o nowym użytkowniku.
 
 ***
