@@ -73,3 +73,26 @@ Wejście na stronę z listą wydarzeń.
 
 Wyświetlone są wszystkie wydarzenia.
 
+## US 8
+**Jako:** Zalogowany użytkownik prywatny.
+
+**Chcę:** Zapłacić za wydarzenie płatne.
+
+**Aby:** Dostać potwierdzenie od organizatora.
+***
+**Warunki początkowe**
+
+Użytkownik prywatny wyraził chęć wzięcia udziału w płatnym wydarzeniu, ale jego uczestnictwo jeszcze nie jest potwierdzone płatnością za wydarzenie.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy użytkownik prywatny che potwierdzić swój udział w płatnym wydarzeniu.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej się obsługą płatności.
+
+**Warunki końcowe**
+
+Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
+
