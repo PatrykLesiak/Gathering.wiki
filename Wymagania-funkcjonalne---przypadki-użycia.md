@@ -211,3 +211,25 @@ Kliknięcie przycisku wysyłającego prośbę o unieważnienie oceny/komentarza.
 
 Użytkownik, który wystawił ocenę/komentarz dostaje prośbę o unieważnienie go.
 
+## US 19
+**Jako:** Zalogowany użytkownik, który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
+
+**Chcę:** Uzyskać kontakt do administratora systemu.
+
+**Aby:** Napisać wiadomość ze zgłoszeniem naruszenia regulaminu (wypełnienie odpowiedniego formularza).
+***
+**Warunki początkowe**
+
+Użytkownik nie dostał zwrotu pieniędzy od organizatora w wyznaczonym terminie.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy użytkownik chce zgłosić fakt, że organizator nie zwrócił mu pieniędzy.
+
+**Wyzwalacz**
+
+Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
+
+**Warunki końcowe**
+
+Administrator dostaje odpowiednią wiadomość.
