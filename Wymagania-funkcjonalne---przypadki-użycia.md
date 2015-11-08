@@ -50,3 +50,26 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 
 Użytkownik jest zapisany na wydarzenie.
 
+## US 4
+**Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator).
+
+**Chcę:** Przeglądać wszystkie wydarzenia.
+
+**Aby:** Poznać ofertę organizatorów.
+***
+**Warunki początkowe**
+
+Wydarzenia nie są wyświetlone.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy użytkownik chce zobaczyć dostępne wydarzenia.
+
+**Wyzwalacz**
+
+Wejście na stronę z listą wydarzeń.
+
+**Warunki końcowe**
+
+Wyświetlone są wszystkie wydarzenia.
+
