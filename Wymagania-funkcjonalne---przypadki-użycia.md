@@ -22,7 +22,31 @@ Kliknięcie przycisku do rejestracji nowego użytkownika.
 W bazie danych systemu istnieje wpis o nowym użytkowniku.
 
 
-# US 2
+## US 2
 **Jako: ** 
 **Chcę: ** 
 **Aby: ** 
+
+## US 3
+**Jako:** Zalogowany użytkownik.
+
+**Chcę:** Zapisać się na wydarzenie.
+
+**Aby:** Móc w nim uczestniczyć.
+***
+**Warunki początkowe**
+
+Zalogowany użytkownik jest nie zapisany na konkretne wydarzenie.
+
+**Częstotliwość wykonania**
+
+Za każdym razem, gdy użytkownik zalogowany chce się zapisać na wydarzenie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku dołączenia do wydarzenia.
+
+**Warunki końcowe**
+
+Użytkownik jest zapisany na wydarzenie.
+
