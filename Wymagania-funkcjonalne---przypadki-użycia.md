@@ -165,3 +165,26 @@ Kliknięcie przycisku odwołania wydarzenia.
 
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
+## US 17
+**Jako:** Zalogowana osoba prywatna.
+
+**Chcę:** Zmienić status swojego konta na pozwalające dodawać płatne wydarzenia.
+
+**Aby:** Otrzymać pieniądze za płatne wydarzenia.
+***
+**Warunki początkowe**
+
+Użytkownik posiada konto, które nie posiada informacji potrzebnych do zapłacenia mu za wydarzenie.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy użytkownik prywatny chce zacząć organizować płatne wydarzenia.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku zapisującego wymagane informacje w profilu użytkownika.
+
+**Warunki końcowe**
+
+Użytkownik posiada konto pozwalające na dodawanie płatnych wydarzeń.
+
