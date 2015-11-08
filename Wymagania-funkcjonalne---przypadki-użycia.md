@@ -188,3 +188,26 @@ Kliknięcie przycisku zapisującego wymagane informacje w profilu użytkownika.
 
 Użytkownik posiada konto pozwalające na dodawanie płatnych wydarzeń.
 
+## US 18
+**Jako:** Zalogowany organizator wydarzenia.
+
+**Chcę:** Wysłać prośbę o unieważnienie oceny/komentarza do użytkownika.
+
+**Aby:** Poprawić ocenę ogólną organizatora.
+***
+**Warunki początkowe**
+
+Organizator posiada ocenę/komentarz od użytkownika, który chce unieważnić.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy organizator chce unieważnienia oceny/komentarza.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku wysyłającego prośbę o unieważnienie oceny/komentarza.
+
+**Warunki końcowe**
+
+Użytkownik, który wystawił ocenę/komentarz dostaje prośbę o unieważnienie go.
+
