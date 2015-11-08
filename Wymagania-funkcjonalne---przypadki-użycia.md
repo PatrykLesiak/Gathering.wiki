@@ -96,3 +96,26 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
+## US 10
+**Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
+
+**Chcę:** Ocenić wydarzenie.
+
+**Aby:** Zachęcić/zniechęcić innych użytkowników do uczestnictwa w imprezach danego organizatora.
+***
+**Warunki początkowe**
+
+Użytkownik wziął udział w wydarzeniu, bądź wydarzenie zostało odwołane przez organizatora.
+
+**Częstotliwość wykonania**
+
+Gdy użytkownik chce wyrazić swoją opinię na temat organizatora.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku oceń organizatora.
+
+**Warunki końcowe**
+
+Opinia użytkownika na temat organizatora jest zapisana.
+
