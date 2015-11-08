@@ -31,3 +31,17 @@ W trakcie ustalania z prowadzcym.
 * xx/01/2016 - czas na ewentualne zmiany
 * xx/01/2016 - zakończenie tworzenia dokumentacji projektu
 * xx/01/2016 - oddanie gotowego projektu
+
+# Interesariusze:
+
+Twórcy:
+* Właściciele pomysłu
+* Programiści
+
+Klienci:
+* Koła naukowe
+* Hotele
+* Biura turystyczne
+* Organizatorzy imprez masowych, kulturalnych itp.
+
+dopisać oczekiwania dla każdego interesariusza, rozbić Hotele na konkretne stanowiska, jakie działania zgodne z ich oczekiwanianimi
