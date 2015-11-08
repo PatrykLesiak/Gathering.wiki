@@ -6,3 +6,28 @@ Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami 
 
 # Słownik
 Słownik znajduje się w osobnym pliku dokumentacji projektu. [Link]
+
+# Aktorzy
+**Niezarejestrowany użytkownik** - użytkownik serwisu nieposiadający aktywnego konta.
+
+**Niezalogowany użytkownik** - użytkownik serwisu posiadający aktywne konto w serwisie, na które nie jest zalogowany.
+
+**Zalogowany użytkownik** - użytkownik, który potwierdził swoją tożsamość przez wypełnienie formularza danymi, które można przypasować do wpisów w bazie danych.
+
+**Osoba publiczna / organizator** - użytkownik, który może wystawiać tylko płatne wydarzenia. Do jego konta przypisane są informację o tożsamości firmy lub organizacji.
+
+**Osoba prywatna** - użytkownik, który może wystawiać tylko bezpłatne wydarzenia.
+
+# Etapy projektu:
+
+W trakcie ustalania z prowadzcym.
+
+* 27/10/2015 - utworzenie projektu
+* 03/11/2015 - zakończenie przygotowania wymagań projektu wraz z głównymi scenariuszami
+* 10/11/2015 - postawienie zarysu projektu w repozytorium GitHub
+* xx/12/2015 - koniec implementacji dema projektu
+* xx/12/2015 - weryfikacja wymagań klienta
+* xx/12/2015 - zakończenie tworzenia dokumentacji użytkownika
+* xx/01/2016 - czas na ewentualne zmiany
+* xx/01/2016 - zakończenie tworzenia dokumentacji projektu
+* xx/01/2016 - oddanie gotowego projektu
