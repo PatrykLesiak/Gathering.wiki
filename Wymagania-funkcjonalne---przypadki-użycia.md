@@ -119,3 +119,26 @@ Kliknięcie przycisku oceń organizatora.
 
 Opinia użytkownika na temat organizatora jest zapisana.
 
+## US 14
+**Jako:** Użytkownik będący osobą prywatną.
+
+**Chcę:** Zrezygnować z wydarzenia płatnego przed upływem terminu rezygnacji (termin ten ustalony jest przez organizatora).
+
+**Aby:** Otrzymać zwrot pieniędzy za bilet.
+***
+**Warunki początkowe**
+
+Użytkownik zapłacił za bilet.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy użytkownik ma bilet na płatne wydarzenie, ale chce zrezygnować.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku rezygnacji z wydarzenia.
+
+**Warunki końcowe**
+
+Użytkownik nie bierze udziału w wydarzeniu.
+
