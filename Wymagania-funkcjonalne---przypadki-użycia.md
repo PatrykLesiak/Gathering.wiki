@@ -142,3 +142,26 @@ Kliknięcie przycisku rezygnacji z wydarzenia.
 
 Użytkownik nie bierze udziału w wydarzeniu.
 
+## US 15
+**Jako:** Zalogowany użytkownik (osoba prywatna, publiczna).
+
+**Chcę:** Odwołać bezpłatne wydarzenie.
+
+**Aby:** Zapisani użytkownicy na wydarzenie dostali powiadomienie mailowe.
+***
+**Warunki początkowe**
+
+Użytkownicy są zapisani na wydarzenie bezpłatne, a organizator chce je odwołać.
+
+**Częstotliwość wykonania**
+
+Zawsze gdy organizator chce odwołać bezpłatne wydarzenie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku odwołania wydarzenia.
+
+**Warunki końcowe**
+
+Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
+
