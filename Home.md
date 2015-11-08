@@ -1,1 +1,2 @@
-Welcome to the Gathering wiki!
+1. Wprowadzenie
+2. 
