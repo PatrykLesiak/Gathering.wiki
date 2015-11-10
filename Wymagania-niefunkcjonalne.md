@@ -1,1 +1,44 @@
-## US 1
+## Wymagania względem projektu
+
+* Termin zakończenie projektu 31.01.2016r.
+* Terminarz zakończenia poszczególnych etapów pracy (we wprowadzeniu)
+
+## Reguły biznesowe
+
+* obowiązujące prawo dotyczące ochrony danych osobowych
+
+## Ograniczenia implementacji
+
+* nie są brane pod uwagę rozwiązania płatne w celach komercyjnych
+
+ograniczenia wybranych technologii:
+
+* Java EE wersja 7.0
+* HTML 5
+* CSS 3
+* JAVA DB
+* JavaScript
+
+## Dostępność, wydajność, niezawodność
+
+Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, co zwiększa dostępność rozwiązania do maksimum. System będzie w stanie obsłużyć wielu użytkowników jednocześnie, przy jednoczesnym ograniczeniu do maksymalnej prędkości łącza. Dokładna ilość operacji przeprowadzanych w jednym momencie nie została jeszcze określona.
+
+## Użyteczność
+
+* satysfakcja użytkowników z korzystania z naszego produktu
+* ograniczenie błędów implementacyjnych do minimum
+* prostota obsługi,
+* cykliczny powrót do korzystania z naszego produktu (np. co wakacje),
+* efektywność pod względem wyglądu i możliwości.
+
+
+## Dokumentacja
+
+* dokumentacja użytkownika,
+* dokumentacja dla organizatorów,
+* dokumentacja projektowa,
+* kod samodokumentujący się.
+
+## Utrzymanie systemu
+
+W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane przez okres dziesięciu lat od daty wdrożenia. Natomiast w przypadku zwykłej wersji aplikacji wsparcie to będzie udzielane przez cały okres istnienia jej na rynku.
