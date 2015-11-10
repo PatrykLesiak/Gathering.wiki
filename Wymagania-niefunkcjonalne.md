@@ -42,3 +42,9 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 ## Utrzymanie systemu
 
 W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane przez okres dziesięciu lat od daty wdrożenia. Natomiast w przypadku zwykłej wersji aplikacji wsparcie to będzie udzielane przez cały okres istnienia jej na rynku.
+
+## Problemy i ryzyka
+
+* konkurancyjne rozwiązania
+* konieczność przetrzymywania w bazie danych osobowych
+* konieczność używania zewnętrznych systemów płatniczych
