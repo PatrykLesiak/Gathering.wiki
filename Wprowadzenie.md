@@ -5,7 +5,7 @@ System służy do zarządzania kalendarzem wydarzeń i imprez. Jest narzędziem,
 Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami takimi jak imprezy masowe, wydarzenia kulturalne itp.
 
 # Słownik
-[Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87) znajduje się w osobnym pliku dokumentacji projektu. [Link](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)
+[Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87) znajduje się w osobnym pliku dokumentacji projektu.
 
 # Aktorzy
 **Niezarejestrowany użytkownik** - użytkownik serwisu nieposiadający aktywnego konta.
