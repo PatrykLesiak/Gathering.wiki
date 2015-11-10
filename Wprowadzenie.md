@@ -101,10 +101,5 @@ W trakcie ustalania z prowadzcym.
 * kontrola wydanych pieniędzy,
 * kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
 
-# Dane kontaktowe
-* Kosior Piotr -  tripletime [at] tlen.pl 
-* Lesiak Patryk - patryk.lesiakk [at] gmail.com  
-* Socha Rafał -    rafalsocha3 [at] gmail.com 
-
 
 ## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
