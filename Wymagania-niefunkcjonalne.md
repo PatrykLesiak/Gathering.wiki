@@ -1,7 +1,7 @@
 ## Wymagania względem projektu
 
 * Termin zakończenie projektu 31.01.2016r.
-* Terminarz zakończenia poszczególnych etapów pracy (we wprowadzeniu)
+* Terminarz zakończenia poszczególnych etapów pracy [(we Wprowadzeniu)](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie)
 
 ## Reguły biznesowe
 
