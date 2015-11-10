@@ -20,4 +20,4 @@ Serwis będzie testowany przez testerów nieuczestniczących w projekcie
 # Problemy i ryzyka
 
 
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)
+## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-wdro%C5%BCenia)
