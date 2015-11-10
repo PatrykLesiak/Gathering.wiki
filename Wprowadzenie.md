@@ -105,3 +105,7 @@ W trakcie ustalania z prowadzcym.
 * Kosior Piotr -  tripletime [at] tlen.pl 
 * Lesiak Patryk - patryk.lesiakk [at] gmail.com  
 * Socha Rafał -    rafalsocha3 [at] gmail.com 
+
+
+
+# [Wymagania funkcjonalne : historyjki użytkownika](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
