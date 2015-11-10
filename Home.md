@@ -16,3 +16,7 @@
 ## Dokumentacja architektury systemu:
 
 1. [Wprowadzenie](https://github.com/PatrykLesiak/Gathering/wiki/Architektura)
+
+#### W przygotowaniu:
+
+1. [Diagram wdrożenia](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-wdro%C5%BCenia)
