@@ -104,4 +104,4 @@ W trakcie ustalania z prowadzcym.
 # Dane kontaktowe
 * Kosior Piotr -  tripletime [at] tlen.pl 
 * Lesiak Patryk - patryk.lesiakk [at] gmail.com  
-* Socha Rafa -    rafalsocha3 [at] gmail.com 
+* Socha Rafał -    rafalsocha3 [at] gmail.com 
