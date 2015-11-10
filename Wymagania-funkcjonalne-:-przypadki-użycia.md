@@ -147,4 +147,4 @@ brak
 brak
 
 
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-niefunkcjonalne)
+## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-przypadk%C3%B3w-u%C5%BCycia)
