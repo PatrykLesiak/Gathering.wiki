@@ -4,6 +4,15 @@ System służy do zarządzania kalendarzem wydarzeń i imprez. Jest narzędziem,
 # Cele do osiągnięcia
 Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami takimi jak imprezy masowe, wydarzenia kulturalne itp.
 
+# Wizja:
+
+Oferowany produkt, to przydatne narzędzie dla oraganizatorów imprez masowych i kulturalnych.
+Dzięki niemu ułatwimy zarządzanie kalendarzem wydarzeń w hotelach, biurach turystycznych, a nawet kołach naukowych.
+
+Z perspektywy organizatorów jest to spójne i kompleksowe narzędzie do polecania imprez, zbierania listy nazwisk i przydatnych informacji o uczestnikach, które dodatkowo umożliwia wirtualne płatności oraz zbieranie informacji zwrotnych od uczestników.
+
+Klienci będą zadowoleni z możliwości kontrolowania terminów spotkań i wydarzeń, na których chcą się pojawić. Nigdy nie będą musieli pojawić się w dwóch miejscach jednocześnie. Pracę z produktem ułatwi brak konieczności opłacania wycieczek gotówką, wyrażenia chęci otrzymania gadżetów, a dodatkowo możliwość oceny danego eventu.
+
 # Słownik
 [Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87) znajduje się w osobnym pliku dokumentacji projektu.
 
@@ -91,3 +100,8 @@ W trakcie ustalania z prowadzcym.
 * ocena organizatora,
 * kontrola wydanych pieniędzy,
 * kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
+
+# Dane kontaktowe:
+* Kosior Piotr -  tripletime [at] tlen.pl 
+* Lesiak Patryk - patryk.lesiakk [at] gmail.com  
+* Socha Rafa -    rafalsocha3 [at] gmail.com 
