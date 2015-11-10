@@ -107,5 +107,4 @@ W trakcie ustalania z prowadzcym.
 * Socha Rafał -    rafalsocha3 [at] gmail.com 
 
 
-
-# [Wymagania funkcjonalne : historyjki użytkownika](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
+## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
