@@ -33,9 +33,9 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 
 # Dokumentacja
 
-* dokumentacja użytkownika,
-* dokumentacja dla organizatorów,
-* dokumentacja projektowa,
+* instrukcja dla użytkowników i organizatorów,
+* dokumentacja analityczna systemu,
+* dokumentacja architektury systemu,
 * kod samodokumentujący się.
 
 # Utrzymanie systemu
