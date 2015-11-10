@@ -49,4 +49,4 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 * konieczność używania zewnętrznych systemów płatniczych
 
 
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)
+## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas)
