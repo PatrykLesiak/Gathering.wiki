@@ -55,12 +55,12 @@ W trakcie ustalania z prowadzcym.
 * zwiększenie kontroli finansów.
 
 **Menadżerowie w hotelach:**
-* możliwość korzystania z praktycznych narzędzi ułatwiających pracę,
-* możliwość otrzymania informacji zwrotnej z opinią,
+* korzystanie z praktycznych narzędzi ułatwiających pracę,
+* otrzymanie informacji zwrotnej z opinią,
 * wzajemne współdzielenie doświadczenia,
 * wymiana informacji,
 * wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
-* możliwość wykazania się.
+* możliwość wykazania się przed kieronwnictwem.
 
 **Właściciele hoteli:**
 * podjęcie współpracy z innymi firmami,
@@ -68,8 +68,8 @@ W trakcie ustalania z prowadzcym.
 * zwiększenie zysków.
 
 **Organizatorzy wydarzeń w biurach turystycznych:**
-* możliwość korzystania z praktycznych narzędzi ułatwiających pracę,
-* możliwość otrzymania informacji zwrotnej z opinią,
+* korzystanie z praktycznych narzędzi ułatwiających pracę,
+* otrzymanie informacji zwrotnej z opinią,
 * wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
 * zmiana sposobu płatności u rezydentów - brak konieczności opłacania wydarzeń w ramach wyjazdów gotówką,
 * podjęcie współpracy z innymi firmami z branży.
@@ -80,6 +80,14 @@ W trakcie ustalania z prowadzcym.
 * zwiększenie zysków.
 
 **Organizatorzy imprez masowych, kulturalnych itp.:**
-* możliwość darmowego korzystania z praktycznych narzędzi ułatwiających pracę,
-* możliwość otrzymania informacji zwrotnej z opinią,
-* możliwość sprawdzania terminów podobnych wydarzeń - co wpłynie na większe zyski.
+* korzystanie z praktycznych narzędzi ułatwiających pracę,
+* otrzymanie informacji zwrotnej z opinią,
+* sprawdzenie popytu na gadżety,
+* sprawdzanie terminów podobnych wydarzeń - co wpłynie na większe zyski.
+
+**Osoby zapisujące się na wydarzenia:**
+* łatwość przeglądania oferty,
+* zgłoszenie chęci posiadania pamiątek (kubki, koszulki),
+* ocena organizatora,
+* kontrola wydanych pieniędzy,
+* kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
