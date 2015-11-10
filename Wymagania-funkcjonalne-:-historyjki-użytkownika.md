@@ -433,4 +433,4 @@ Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
 
 Administrator dostaje odpowiednią wiadomość.
 
-# [Wymagania funkcjonalne : przypadki użycia](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-przypadki-u%C5%BCycia)
+## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-przypadki-u%C5%BCycia)
