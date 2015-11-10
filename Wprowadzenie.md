@@ -35,8 +35,15 @@ W trakcie ustalania z prowadzcym.
 # Interesariusze:
 
 Twórcy:
-* Właściciele pomysłu
-* Programiści
+* Właściciele pomysłu:
+-pomyślność wdrożenia pomysłu,
+-awans społeczny w danej grupie,
+-zysk
+* Programiści: 
+-rozwój własnych umiejętności,
+-awans społeczny w danej grupie,
+-możliwość wykazania się umijętnościami
+-zysk
 
 Klienci:
 * Koła naukowe
