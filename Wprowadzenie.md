@@ -4,7 +4,7 @@ System służy do zarządzania kalendarzem wydarzeń i imprez. Jest narzędziem,
 # Cele do osiągnięcia
 Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami takimi jak imprezy masowe, wydarzenia kulturalne itp.
 
-# Wizja:
+# Wizja
 
 Oferowany produkt, to przydatne narzędzie dla oraganizatorów imprez masowych i kulturalnych.
 Dzięki niemu ułatwimy zarządzanie kalendarzem wydarzeń w hotelach, biurach turystycznych, a nawet kołach naukowych.
@@ -101,7 +101,7 @@ W trakcie ustalania z prowadzcym.
 * kontrola wydanych pieniędzy,
 * kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
 
-# Dane kontaktowe:
+# Dane kontaktowe
 * Kosior Piotr -  tripletime [at] tlen.pl 
 * Lesiak Patryk - patryk.lesiakk [at] gmail.com  
 * Socha Rafa -    rafalsocha3 [at] gmail.com 
