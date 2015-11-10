@@ -34,7 +34,7 @@ W trakcie ustalania z prowadzcym.
 
 # Interesariusze:
 
-Twórcy:
+**Twórcy:**
 
 **Właściciele pomysłu:**
 * pomyślność wdrożenia pomysłu,
@@ -47,10 +47,39 @@ Twórcy:
 * możliwość wykazania się umijętnościami,
 * zysk.
 
-Klienci:
-* Koła naukowe
-* Hotele
-* Biura turystyczne
-* Organizatorzy imprez masowych, kulturalnych itp.
+**Klienci:**
 
-dopisać oczekiwania dla każdego interesariusza, rozbić Hotele na konkretne stanowiska, jakie działania zgodne z ich oczekiwanianimi
+**Samorządy kół naukowych:**
+* możliwość darmowego korzystania z praktycznych narzędzi ułatwiających pracę,
+
+* zwiększenie kontroli finansów.
+
+**Menadżerowie w hotelach:**
+* możliwość korzystania z praktycznych narzędzi ułatwiających pracę,
+* możliwość otrzymania informacji zwrotnej z opinią,
+* wzajemne współdzielenie doświadczenia,
+* wymiana informacji,
+* wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
+* możliwość wykazania się.
+
+**Właściciele hoteli:**
+* podjęcie współpracy z innymi firmami,
+* większa kontrola finansów,
+* zwiększenie zysków.
+
+**Organizatorzy wydarzeń w biurach turystycznych:**
+* możliwość korzystania z praktycznych narzędzi ułatwiających pracę,
+* możliwość otrzymania informacji zwrotnej z opinią,
+* wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
+* zmiana sposobu płatności u rezydentów - brak konieczności opłacania wydarzeń w ramach wyjazdów gotówką,
+* podjęcie współpracy z innymi firmami z branży.
+
+**Właściciele biur turystycznych:**
+* podjęcie współpracy z innymi firmami,
+* większa kontrola finansów,
+* zwiększenie zysków.
+
+**Organizatorzy imprez masowych, kulturalnych itp.:**
+* możliwość darmowego korzystania z praktycznych narzędzi ułatwiających pracę,
+* możliwość otrzymania informacji zwrotnej z opinią,
+* możliwość sprawdzania terminów podobnych wydarzeń - co wpłynie na większe zyski.
