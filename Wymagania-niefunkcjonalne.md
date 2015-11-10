@@ -47,3 +47,5 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 * konkurancyjne rozwiązania
 * konieczność przetrzymywania w bazie danych osobowych
 * konieczność używania zewnętrznych systemów płatniczych
+
+# [Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)
