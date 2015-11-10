@@ -1,13 +1,13 @@
-## Wymagania względem projektu
+# Wymagania względem projektu
 
 * Termin zakończenie projektu 31.01.2016r.
 * Terminarz zakończenia poszczególnych etapów pracy (zgodny z umieszczonym we [wprowadzeniu](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie))
 
-## Reguły biznesowe
+# Reguły biznesowe
 
 * obowiązujące prawo dotyczące ochrony danych osobowych
 
-## Ograniczenia implementacji
+# Ograniczenia implementacji
 
 * nie są brane pod uwagę rozwiązania płatne w celach komercyjnych
 
@@ -19,11 +19,11 @@ ograniczenia wybranych technologii:
 * JAVA DB
 * JavaScript
 
-## Dostępność, wydajność, niezawodność
+# Dostępność, wydajność, niezawodność
 
 Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, co zwiększa dostępność rozwiązania do maksimum. System będzie w stanie obsłużyć wielu użytkowników jednocześnie, przy jednoczesnym ograniczeniu do maksymalnej prędkości łącza. Dokładna ilość operacji przeprowadzanych w jednym momencie nie została jeszcze określona.
 
-## Użyteczność
+# Użyteczność
 
 * satysfakcja użytkowników z korzystania z naszego produktu
 * ograniczenie błędów implementacyjnych do minimum
@@ -31,19 +31,18 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 * cykliczny powrót do korzystania z naszego produktu (np. co wakacje),
 * efektywność pod względem wyglądu i możliwości.
 
-
-## Dokumentacja
+# Dokumentacja
 
 * dokumentacja użytkownika,
 * dokumentacja dla organizatorów,
 * dokumentacja projektowa,
 * kod samodokumentujący się.
 
-## Utrzymanie systemu
+# Utrzymanie systemu
 
 W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane przez okres dziesięciu lat od daty wdrożenia. Natomiast w przypadku zwykłej wersji aplikacji wsparcie to będzie udzielane przez cały okres istnienia jej na rynku.
 
-## Problemy i ryzyka
+# Problemy i ryzyka
 
 * konkurancyjne rozwiązania
 * konieczność przetrzymywania w bazie danych osobowych
