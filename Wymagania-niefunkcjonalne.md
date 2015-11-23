@@ -25,7 +25,7 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 
 # Użyteczność
 
-* satysfakcja użytkowników z korzystania z naszego produktu
+* nasz produkt będzie skracał czas przygotowania wydarzenia przez organizatora poprzez szereg funkcjonalności oraz ułatwiał zwykłym użytkownikom możliwość znalezienia interesującego ich wydarzenia oraz wzięcie w nim udziału, co będzie przekładało się na satysfakcję
 * ograniczenie błędów implementacyjnych do minimum
 * prostota obsługi,
 * cykliczny powrót do korzystania z naszego produktu (np. co wakacje),
@@ -44,8 +44,9 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 
 # Problemy i ryzyka
 
-* konkurencyjne rozwiązania,
-* konieczność przetrzymywania w bazie danych osobowych,
+* istnieje mała szansa na powstanie podobnego systemu przed ukończeniem prac nad naszym systemem,
+* zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego
+* konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników,
 * konieczność używania zewnętrznych systemów płatniczych.
 
 
