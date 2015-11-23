@@ -33,7 +33,7 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 
 # Dokumentacja
 
-* instrukcja dla użytkowników i organizatorów,
+* instrukcja obsługi systemu dla osób chcących się zapisać na wydarzenia oraz organizatorów,
 * dokumentacja analityczna systemu (produkt analizy biznesowej, zawiera procesy biznesowe, wymagania funkcjonalne i niefunkcjonalne),
 * dokumentacja architektury systemu,
 * samodokumentujący się kod (taki, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi).
