@@ -36,7 +36,7 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 * instrukcja dla użytkowników i organizatorów,
 * dokumentacja analityczna systemu,
 * dokumentacja architektury systemu,
-* kod samodokumentujący się.
+* samodokumentujący się kod (kod, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi).
 
 # Utrzymanie systemu
 
