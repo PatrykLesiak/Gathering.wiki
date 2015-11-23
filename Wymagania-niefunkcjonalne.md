@@ -34,9 +34,9 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 # Dokumentacja
 
 * instrukcja dla użytkowników i organizatorów,
-* dokumentacja analityczna systemu,
+* dokumentacja analityczna systemu (produkt analizy biznesowej, zawiera procesy biznesowe, wymagania funkcjonalne i niefunkcjonalne),
 * dokumentacja architektury systemu,
-* samodokumentujący się kod (kod, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi).
+* samodokumentujący się kod (taki, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi).
 
 # Utrzymanie systemu
 
