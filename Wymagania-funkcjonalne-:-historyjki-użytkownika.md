@@ -11,7 +11,7 @@ Użytkownik nie posiada zarejestrowanego konta w serwisie.
 
 **Częstotliwość wykonania**
 
-Użytkownik rejestruje koto tylko raz.
+Na początku do 10 razy dziennie, potem stopniowo coraz więcej, w najlepszym momencie około 100 razy dziennie.
 
 **Wyzwalacz**
 
@@ -35,7 +35,7 @@ Użytkownik posiada zarejestrowane konto w serwisie i nie jest zalogowany.
 
 **Częstotliwość wykonania**
 
-Użytkownik loguje się raz podczas sesji http.
+10000 razy dziennie.
 
 **Wyzwalacz**
 
@@ -58,7 +58,7 @@ Zalogowany użytkownik jest nie zapisany na konkretne wydarzenie.
 
 **Częstotliwość wykonania**
 
-Za każdym razem, gdy użytkownik zalogowany chce się zapisać na wydarzenie.
+500 razy dziennie.
 
 **Wyzwalacz**
 
@@ -81,7 +81,7 @@ Wydarzenia nie są wyświetlone.
 
 **Częstotliwość wykonania**
 
-Zawsze gdy użytkownik chce zobaczyć dostępne wydarzenia.
+30 000 razy dziennie.
 
 **Wyzwalacz**
 
@@ -104,7 +104,7 @@ Użytkownik wystawił słowny komentarz do wydarzenia.
 
 **Częstotliwość wykonania**
 
-Zależna od jakości oraz wielkości danego wydarzenia.
+50 razy dziennie.
 
 **Wyzwalacz**
 
@@ -127,7 +127,7 @@ Organizator nie posiada podobnego wydarzenia przypisanego do swojego konta.
 
 **Częstotliwość wykonania**
 
-Zależna od aktywności organizatora.
+5 razy dziennie.
 
 **Wyzwalacz**
 
@@ -150,7 +150,7 @@ Użytkownik nie posiada podobnego wydarzenia przypisanego do swojego konta.
 
 **Częstotliwość wykonania**
 
-Zależna od aktywności użytkownika.
+30 razy dziennie.
 
 **Wyzwalacz**
 
@@ -173,7 +173,7 @@ Użytkownik prywatny wyraził chęć wzięcia udziału w płatnym wydarzeniu, al
 
 **Częstotliwość wykonania**
 
-Zawsze gdy użytkownik prywatny che potwierdzić swój udział w płatnym wydarzeniu.
+50 razy dziennie.
 
 **Wyzwalacz**
 
@@ -193,7 +193,7 @@ Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzeni
 
 **Częstotliwość wykonania**
 
-Zależna od użytkownika.
+30 000 razy dziennie.
 
 **Wyzwalacz**
 
@@ -216,7 +216,7 @@ Użytkownik wziął udział w wydarzeniu, bądź wydarzenie zostało odwołane p
 
 **Częstotliwość wykonania**
 
-Gdy użytkownik chce wyrazić swoją opinię na temat organizatora.
+Raz na dwa dni.
 
 **Wyzwalacz**
 
@@ -239,7 +239,7 @@ Użytkownik, którego administrator chce zablokować znajduje się jako zapis w 
 
 **Częstotliwość wykonania**
 
-Zależna od użytkowników i administratorów.
+1 raz na tydzień.
 
 **Wyzwalacz**
 
@@ -262,7 +262,7 @@ Wypełniony formularz rejestracyjny jest widoczny dla administratora.
 
 **Częstotliwość wykonania**
 
-Zależna od popularności serwisu.
+2 razy dziennie.
 
 **Wyzwalacz**
 
@@ -285,7 +285,7 @@ Użytkownik napisał komentarz słowny do wydarzenia.
 
 **Częstotliwość wykonania**
 
-Zależna od użytkowników serwisu.
+3 razy dziennie.
 
 **Wyzwalacz**
 
@@ -308,7 +308,7 @@ Użytkownik zapłacił za bilet.
 
 **Częstotliwość wykonania**
 
-Zawsze gdy użytkownik ma bilet na płatne wydarzenie, ale chce zrezygnować.
+3 razy dziennie.
 
 **Wyzwalacz**
 
@@ -331,7 +331,7 @@ Użytkownicy są zapisani na wydarzenie bezpłatne, a organizator chce je odwoł
 
 **Częstotliwość wykonania**
 
-Zawsze gdy organizator chce odwołać bezpłatne wydarzenie.
+10 razy dziennie.
 
 **Wyzwalacz**
 
@@ -358,7 +358,7 @@ Zależne od organizatora. Rzadko.
 
 **Wyzwalacz**
 
-Kliknięcie przycisku odwołania wydarzenia.
+Raz na dwa dni.
 
 **Warunki końcowe**
 
@@ -377,7 +377,7 @@ Użytkownik posiada konto, które nie posiada informacji potrzebnych do zapłace
 
 **Częstotliwość wykonania**
 
-Zawsze gdy użytkownik prywatny chce zacząć organizować płatne wydarzenia.
+Raz na trzy dni.
 
 **Wyzwalacz**
 
@@ -400,7 +400,7 @@ Organizator posiada ocenę/komentarz od użytkownika, który chce unieważnić.
 
 **Częstotliwość wykonania**
 
-Zawsze gdy organizator chce unieważnienia oceny/komentarza.
+Raz na cztery dni.
 
 **Wyzwalacz**
 
@@ -423,7 +423,7 @@ Użytkownik nie dostał zwrotu pieniędzy od organizatora w wyznaczonym terminie
 
 **Częstotliwość wykonania**
 
-Zawsze gdy użytkownik chce zgłosić fakt, że organizator nie zwrócił mu pieniędzy.
+Raz na tydzień.
 
 **Wyzwalacz**
 
