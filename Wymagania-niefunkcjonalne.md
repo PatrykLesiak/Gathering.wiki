@@ -44,9 +44,9 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 
 # Problemy i ryzyka
 
-* konkurancyjne rozwiązania
-* konieczność przetrzymywania w bazie danych osobowych
-* konieczność używania zewnętrznych systemów płatniczych
+* konkurencyjne rozwiązania,
+* konieczność przetrzymywania w bazie danych osobowych,
+* konieczność używania zewnętrznych systemów płatniczych.
 
 
 ## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas)
