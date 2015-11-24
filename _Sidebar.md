@@ -17,7 +17,7 @@
 6. [Diagram przypadków użycia](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-przypadk%C3%B3w-u%C5%BCycia)
 7. [Diagram klas](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas) 
 
-## Dokumentacja architektury systemu:
+### Dokumentacja architektury systemu:
 
 1. [Wprowadzenie](https://github.com/PatrykLesiak/Gathering/wiki/Architektura)
 
