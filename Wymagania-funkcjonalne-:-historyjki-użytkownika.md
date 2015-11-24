@@ -432,5 +432,3 @@ Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
 **Warunki końcowe**
 
 Administrator dostaje odpowiednią wiadomość.
-
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-przypadki-u%C5%BCycia)
