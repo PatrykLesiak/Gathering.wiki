@@ -1,23 +1,21 @@
-# Spis treści
-1. [Strona projektu](https://github.com/PatrykLesiak/Gathering/wiki/Strona-projektu)
+# Gathering
+Aplikacja wykonana w ramach kursu inżynierii oprogramowania.
 
-## Dokumentacja analityczna systemu:
+#### Dane kontaktowe:
 
-1. [Wprowadzenie](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie)
-2. [Wymagania funkcjonalne : historyjki użytkownika](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
-3. [Wymagania funkcjonalne : przypadki użycia](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-przypadki-u%C5%BCycia)
-4. [Wymagania niefunkcjonalne](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-niefunkcjonalne)
-5. [Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)
+* Kosior Piotr -  tripletime [at] tlen.pl 
+* Lesiak Patryk - patryk.lesiakk [at] gmail.com  
+* Socha Rafał -    rafalsocha3 [at] gmail.com 
 
-#### W przygotowaniu:
+#### Wizja:
 
-1. [Diagram przypadków użycia](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-przypadk%C3%B3w-u%C5%BCycia)
-2. [Diagram klas](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas-:-model-dziedziny) 
+Oferowany produkt to spójne i kompleksowe narzędzie dla organizatorów imprez masowych i kulturalnych.
+Dzięki niemu zarządzanie kalendarzem wydarzeń w hotelach, biurach turystycznych, a nawet kołach naukowych staje się bardzo łatwe.
+System służy do przygotowania formularza zapisu na wydarzenia, polecania imprez, zbierania listy nazwisk i przydatnych informacji o uczestnikach.
+Dodatkowo umożliwia użytkownikom wirtualne płatności oraz ocenę eventów po ich zakończeniu, co jest doskonałą informacją zwrotną dla organizatorów.
 
-## Dokumentacja architektury systemu:
-
-1. [Wprowadzenie](https://github.com/PatrykLesiak/Gathering/wiki/Architektura)
-
-#### W przygotowaniu:
-
-2. [Diagram wdrożenia](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-wdro%C5%BCenia)
+Jest to także przydatne narzędzie dla Państwa klientów.
+Uczestnicy eventów dostają możliwość przeglądania wszystkich dostępnych wydarzeń oraz wygodnego zadeklarowania chęci wzięcia w nich udziału.
+Będą zadowoleni z możliwości kontrolowania terminów spotkań i wydarzeń, na których chcą się pojawić.
+Praca z produktem da możliwość oceny danego eventu, wyrażenia chęci otrzymania gadżetów oraz przede wszystkim brak konieczności opłacania wycieczek gotówką.
+Dzięki obsłudze kontroli konfliktów klienci nigdy nie będą musieli pojawić się w dwóch miejscach jednocześnie.
