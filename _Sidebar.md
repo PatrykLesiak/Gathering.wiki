@@ -1,8 +1,8 @@
 # Spis treści
 
-## Wprowadzenie:
+## Strona projektu:
 
-1. [Strona projektu](https://github.com/PatrykLesiak/Gathering/wiki/Home)
+1. [Home](https://github.com/PatrykLesiak/Gathering/wiki/Home)
 
 ## Dokumentacja analityczna systemu:
 
