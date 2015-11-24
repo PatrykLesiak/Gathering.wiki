@@ -15,7 +15,7 @@
 #### W przygotowaniu:
 
 6. [Diagram przypadków użycia](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-przypadk%C3%B3w-u%C5%BCycia)
-7. [Diagram klas](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas-:-model-dziedziny) 
+7. [Diagram klas](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas) 
 
 ## Dokumentacja architektury systemu:
 
