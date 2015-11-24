@@ -1,3 +1,44 @@
+
+# Interesariusze
+
+| Interesariusz | Oczekiwanie | Akcja |
+|-------------------------------------------------|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Właściciel pomysłu | Powodzenie projektu | Maksymalizacja użyteczności dla użytkownika, reklamy zachęcające do korzystania z portalu |
+|  | Zysk | Pobór opłat od organizatorów wydarzeń za korzystanie z portalu |
+| Programiści | Rozwój własnych umiejętności | Wybór technologii, których planujemy się nauczyć |
+|  | Możliwość wykazania się umiejętnościami | Powierzanie spersonalizowanych zadań |
+|  | Zysk | Pobór opłat od organizatorów wydarzeń za korzystanie z portalu |
+| Właściciele hoteli | Podjęcie współpracy z innymi firmami | Umożliwienie wymiany kontaktów i doświadczeń pomiędzy organizatorami |
+|  | Reklama | Umożliwienie zamieszczania obrazków z logo na portalu |
+|  | Większa kontrola finansów | Wprowadzenie możliwości płatności przez internet, zamiast opłat w recepcji |
+|  | Maksymalizacja zysków | Reklamy zachęcające do korzystania z wydarzeń |
+| Organizatorzy wydarzeń w hotelach | Ułatwienie pracy | Dostarczenie narzędzi ułatwiających pracę |
+|  | Otrzymanie informacji zwrotnej z oceną | Wprowadzenie takiej funkcjonalności |
+|  | Wpływ na modyfikację narzędzi pod kątem własnych potrzeb | Możliwość odpłatnej personalizacji produktu |
+|  | Wymiana informacji i doświadczenia z pozostałymi organizatorami | Umożliwienie wymiany kontaktów i doświadczeń pomiędzy organizatorami |
+|  | Możliwość wykazania się przed kierownictwem | Dostarczenie systemu, który z założenia uprości procedury i zaoszczędzi czas pracownika, dzięki czemu można będzie go wykorzystać bardziej produktywnie. |
+| Właściciele biur turystycznych | Podjęcie współpracy z innymi firmami | Umożliwienie wymiany kontaktów i doświadczeń pomiędzy organizatorami |
+|  | Reklama | Umożliwienie zamieszczania obrazków z logo na portalu |
+|  | Większa kontrola finansów | Wprowadzenie możliwości płatności przez internet, zamiast opłat w recepcji |
+|  | Maksymalizacja zysków | Reklamy zachęcające do korzystania z wydarzeń |
+| Organizatorzy wydarzeń w biurach turystycznych  | Ułatwienie pracy | Dostarczenie narzędzi ułatwiających pracę |
+|  | Otrzymanie informacji zwrotnej z oceną | Wprowadzenie takiej funkcjonalności |
+|  | Wpływ na modyfikację narzędzi pod kątem własnych potrzeb | Możliwość odpłatnej personalizacji produktu |
+|  | Podjęcie współpracy z innymi firmami z branży | Możliwość wprowadzenia w kolejnej wersji (wspólne organizowanie eventów, podział ról) |
+|  | Zmiana sposobu płatności u rezydentów - brak konieczności opłacania wydarzeń w ramach wyjazdów gotówką | Wprowadzenie możliwości płatności przez internet, zamiast opłat gotówką u rezydentów |
+| Organizatorzy imprez masowych i kulturalnych | Ułatwienie pracy | Dostarczenie narzędzi ułatwiających pracę |
+|  | Otrzymanie informacji zwrotnej z oceną | Wprowadzenie takiej funkcjonalności |
+|  | Sprawdzenie popytu na gadżety | Użytkownik będzie miał możliwość określenia chęci posiadania gadżetów |
+|  | Sprawdzenie terminów podobnych wydarzeń - co wpłynie na maksymalizację zysków | Możliwość podglądu wydarzeń innych organizatorów |
+| Samorząd kół naukowych | Możliwość darmowego korzystania z narzędzi ułatwiających organizację wydarzeń | Wprowadzenie możliwości darmowego korzystania z systemu dla nowych organizatorów |
+|  | Zwiększenie kontroli finansów | Wprowadzenie możliwości płatności przez internet |
+| Osoby zapisujące się na wydarzenia | Łatwość przeglądania oferty | Możliwość podglądu wszystkich wydarzeń |
+|  | Zgłaszanie chęci posiadania gadżetów (np. kubki, koszulki) | Użytkownik będzie miał możliwość określenia chęci posiadania gadżetów |
+|  | Ocena organizatora | Wprowadzenie takiej funkcjonalności |
+|  | Kontrola wydawanych pieniędzy | Wprowadzenie możliwości płatności przez internet |
+|  | Kontrola zachodzenia na siebie terminów wydarzeń, na które są zapisani | Ostrzeżenia w komencie kolizji terminów |
+
+
 # Opis systemu
 System służy do zarządzania kalendarzem wydarzeń i imprez. Jest narzędziem, które pomaga organizatorom przygotować formularz zapisu na wydarzenia. Uczestnicy dostają możliwość przeglądania wszystkich dostępnych wydarzeń oraz wygodnego zadeklarowania chęci wzięcia udziału oraz opłacenia wydarzenia. Użytkownicy mają możliwość oceny eventów po ich zakończeniu, co jest doskonałą informacją zwrotną dla organizatorów.
 
@@ -30,63 +71,3 @@ Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami 
 * xx/01/2016 - czas na ewentualne zmiany
 * xx/01/2016 - zakończenie tworzenia dokumentacji projektu
 * xx/01/2016 - oddanie gotowego projektu
-
-# Interesariusze:
-
-**Twórcy:**
-
-**Właściciele pomysłu:**
-* pomyślność wdrożenia pomysłu,
-* awans społeczny w danej grupie,
-* zysk.
-
-**Programiści:** 
-* rozwój własnych umiejętności,
-* awans społeczny w danej grupie,
-* możliwość wykazania się umijętnościami,
-* zysk.
-
-**Klienci:**
-
-**Samorządy kół naukowych:**
-* możliwość darmowego korzystania z praktycznych narzędzi ułatwiających pracę,
-
-* zwiększenie kontroli finansów.
-
-**Menadżerowie w hotelach:**
-* korzystanie z praktycznych narzędzi ułatwiających pracę,
-* otrzymanie informacji zwrotnej z opinią,
-* wzajemne współdzielenie doświadczenia,
-* wymiana informacji,
-* wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
-* możliwość wykazania się przed kieronwnictwem.
-
-**Właściciele hoteli:**
-* podjęcie współpracy z innymi firmami,
-* większa kontrola finansów,
-* zwiększenie zysków.
-
-**Organizatorzy wydarzeń w biurach turystycznych:**
-* korzystanie z praktycznych narzędzi ułatwiających pracę,
-* otrzymanie informacji zwrotnej z opinią,
-* wpływ na modyfikację narzędzi pod kątem własnych potrzeb,
-* zmiana sposobu płatności u rezydentów - brak konieczności opłacania wydarzeń w ramach wyjazdów gotówką,
-* podjęcie współpracy z innymi firmami z branży.
-
-**Właściciele biur turystycznych:**
-* podjęcie współpracy z innymi firmami,
-* większa kontrola finansów,
-* zwiększenie zysków.
-
-**Organizatorzy imprez masowych, kulturalnych itp.:**
-* korzystanie z praktycznych narzędzi ułatwiających pracę,
-* otrzymanie informacji zwrotnej z opinią,
-* sprawdzenie popytu na gadżety,
-* sprawdzanie terminów podobnych wydarzeń - co wpłynie na większe zyski.
-
-**Osoby zapisujące się na wydarzenia:**
-* łatwość przeglądania oferty,
-* zgłoszenie chęci posiadania pamiątek (kubki, koszulki),
-* ocena organizatora,
-* kontrola wydanych pieniędzy,
-* kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
