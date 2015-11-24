@@ -4,15 +4,6 @@ System służy do zarządzania kalendarzem wydarzeń i imprez. Jest narzędziem,
 # Cele do osiągnięcia
 Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami takimi jak imprezy masowe, wydarzenia kulturalne itp.
 
-# Wizja
-
-Oferowany produkt to przydatne narzędzie dla organizatorów imprez masowych i kulturalnych.
-Dzięki niemu zarządzanie kalendarzem wydarzeń w hotelach, biurach turystycznych, a nawet kołach naukowych staje się bardzo łatwe.
-
-Klienci będą zadowoleni z możliwości kontrolowania terminów spotkań i wydarzeń, na których chcą się pojawić. Praca z produktem da możliwość oceny danego eventu, wyrażenia chęci otrzymania gadżetów oraz przede wszystkim brak konieczności opłacania wycieczek gotówką. Dzięki obsłudze kontroli konfliktów klienci nigdy nie będą musieli pojawić się w dwóch miejscach jednocześnie.
-
-Z perspektywy organizatorów jest to spójne i kompleksowe narzędzie do polecania imprez, zbierania listy nazwisk i przydatnych informacji o uczestnikach. Dodatkowo umożliwia ono wirtualne płatności oraz zbieranie informacji zwrotnych od uczestników.
-
 # Słownik
 [Słownik pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87) znajduje się w osobnym pliku dokumentacji projektu.
 
@@ -29,11 +20,10 @@ Z perspektywy organizatorów jest to spójne i kompleksowe narzędzie do polecan
 
 # Etapy projektu:
 
-W trakcie ustalania z prowadzcym.
-
 * 27/10/2015 - utworzenie projektu
 * 03/11/2015 - zakończenie przygotowania wymagań projektu wraz z głównymi scenariuszami
 * 10/11/2015 - postawienie zarysu projektu w repozytorium GitHub
+* 24/11/2015 - zakończenie przygotowywania dokumentacji wstępnej
 * xx/12/2015 - koniec implementacji dema projektu
 * xx/12/2015 - weryfikacja wymagań klienta
 * xx/12/2015 - zakończenie tworzenia dokumentacji użytkownika
@@ -100,6 +90,3 @@ W trakcie ustalania z prowadzcym.
 * ocena organizatora,
 * kontrola wydanych pieniędzy,
 * kontrola zachodzenia na siebie wydarzeń, na które chcą pójść.
-
-
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-historyjki-u%C5%BCytkownika)
