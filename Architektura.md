@@ -18,6 +18,3 @@ Serwis internetowy korzysta z bazy danych zapisanej na dysku serwera aplikacji.
 Serwis będzie testowany przez testerów nieuczestniczących w projekcie
 
 # Problemy i ryzyka
-
-
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-wdro%C5%BCenia)
