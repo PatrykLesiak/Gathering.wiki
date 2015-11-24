@@ -48,6 +48,3 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 * zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego
 * konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników,
 * konieczność używania zewnętrznych systemów płatniczych.
-
-
-## [Następna strona](https://github.com/PatrykLesiak/Gathering/wiki/Diagram-klas)
