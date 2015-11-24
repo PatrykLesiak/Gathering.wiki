@@ -36,7 +36,7 @@
 |  | Zgłaszanie chęci posiadania gadżetów (np. kubki, koszulki) | Użytkownik będzie miał możliwość określenia chęci posiadania gadżetów |
 |  | Ocena organizatora | Wprowadzenie takiej funkcjonalności |
 |  | Kontrola wydawanych pieniędzy | Wprowadzenie możliwości płatności przez internet |
-|  | Kontrola zachodzenia na siebie terminów wydarzeń, na które są zapisani | Ostrzeżenia w komencie kolizji terminów |
+|  | Kontrola zachodzenia na siebie terminów wydarzeń, na które są zapisani | Ostrzeżenia w momencie kolizji terminów |
 
 
 # Opis systemu
