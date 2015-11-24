@@ -1,10 +1,10 @@
 # Spis treści
 
-## Strona projektu:
+### Strona projektu:
 
 1. [Home](https://github.com/PatrykLesiak/Gathering/wiki/Home)
 
-## Dokumentacja analityczna systemu:
+### Dokumentacja analityczna systemu:
 
 1. [Wprowadzenie](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie)
 2. [Wymagania funkcjonalne : przypadki użycia](https://github.com/PatrykLesiak/Gathering/wiki/Wymagania-funkcjonalne-:-przypadki-u%C5%BCycia)
