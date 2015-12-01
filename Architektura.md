@@ -22,14 +22,14 @@ Serwis internetowy korzysta z bazy danych zapisanej na dysku serwera aplikacji.
 
 # Model testu
 
-1. Testowanie ręczne
+#### 1. Testowanie ręczne
 1.1. Unit testy
 1.2. Testy wydajnościowe
 1.3. Testy integralności
 
-2. Testowanie automatyczne
+#### 2. Testowanie automatyczne
 Proces automatyzacji testów oprzemy o [Travis-CI](https://travis-ci.org/) oraz [Coveralls](https://coveralls.io/)
 
-3. Serwis będzie testowany przez testerów nieuczestniczących bezpośrednio w projekcie.
+#### 3. Serwis będzie testowany przez testerów nieuczestniczących bezpośrednio w projekcie.
 
 # Problemy i ryzyka
