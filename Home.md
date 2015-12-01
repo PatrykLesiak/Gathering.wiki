@@ -21,3 +21,5 @@ Praca z produktem da możliwość oceny danego eventu, wyrażenia chęci otrzyma
 Dzięki obsłudze kontroli konfliktów klienci nigdy nie będą musieli pojawić się w dwóch miejscach jednocześnie.
 
 ![Logo](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy.png)
+![Logo2](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy2.png)
+![Logo3](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy3.png)
