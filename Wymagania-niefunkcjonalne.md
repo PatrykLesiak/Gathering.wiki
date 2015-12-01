@@ -30,6 +30,9 @@ System tworzy listę automatycznie na podstawie danych osób, które zapisały s
 
 Zadaniem systemu będzie powiadomienie organizatora o przekroczeniu bądź rychłej możliwości przekroczenia dopuszczalnej ilości osób w przestrzeniach zamkniętych lub publicznych, które mogłyby wymagać dodatkowych działań ze strony organizatora. W przyszłości planowana jest automatyzacja procesu powiadamiania - poprzez przygotowanie i wypełnienie odpowiednich dokumentów za organizatora z możliwością wydruku.
 
+#### 6. Otrzymanie biletu
+6.1. Uczestnik dopiero po opłaceniu biletu może go dostać (w formie elektronicznej - na skrzynkę e-mail)
+
 # Ograniczenia implementacji
 
 * nie są brane pod uwagę rozwiązania płatne dla projektów komercyjnych
