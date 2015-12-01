@@ -59,7 +59,7 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 * instrukcja obsługi systemu dla osób chcących się zapisać na wydarzenia oraz organizatorów,
 * dokumentacja analityczna systemu (produkt analizy biznesowej, zawiera procesy biznesowe, wymagania funkcjonalne i niefunkcjonalne),
 * dokumentacja architektury systemu,
-* samodokumentujący się kod (taki, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi).
+* samodokumentujący się kod (zgodnie ze [Słownikiem pojęć](https://github.com/PatrykLesiak/Gathering/wiki/S%C5%82ownik-poj%C4%99%C4%87)).
 
 # Utrzymanie systemu
 
