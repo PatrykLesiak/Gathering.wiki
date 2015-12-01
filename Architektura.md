@@ -35,3 +35,5 @@ Proces automatyzacji testów oprzemy o:
 #### 3. Serwis będzie testowany przez testerów nieuczestniczących bezpośrednio w projekcie.
 
 # Problemy i ryzyka
+
+* zostaną dodane w trakcie implementacji
