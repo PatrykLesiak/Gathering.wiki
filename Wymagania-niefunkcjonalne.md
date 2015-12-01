@@ -5,11 +5,17 @@
 
 # Reguły biznesowe
 
-* obowiązujące prawo dotyczące ochrony danych osobowych
+#### Obowiązujące prawo dotyczące ochrony danych osobowych:
+Konieczność stosowania ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych jest przerzucona na odbiorcę produktu - organizatora (tj. hotel, biuro podróży itd.)
+
+#### Dla biur podróży:
+Obecnie uczestnicy wyjazdów (w tym zagranicznych) organizowanych przez biura podróży zmuszeni są zabrać ze sobą dodatkową ilość gotówki w lokalnej walucie, którą pierwszego lub drugiego dnia opłacają wycieczki fakultatywne poprzez przekazanie gotówki rezydentom oraz wpisanie się na listę.
+
+Nasz system zapewnia brak konieczności posiadania przy sobie gotówki w trakcie wycieczek oraz zapewnia automatyzację procesu zapisu. Nie jest wymagana obecność rezydenta.
 
 # Ograniczenia implementacji
 
-* nie są brane pod uwagę rozwiązania płatne w celach komercyjnych
+* nie są brane pod uwagę rozwiązania płatne dla projektów komercyjnych
 
 ograniczenia wybranych technologii:
 
