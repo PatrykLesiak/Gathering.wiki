@@ -26,8 +26,8 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 # Użyteczność
 
 * nasz produkt będzie skracał czas przygotowania wydarzenia przez organizatora poprzez szereg funkcjonalności oraz ułatwiał zwykłym użytkownikom możliwość znalezienia interesującego ich wydarzenia oraz wzięcie w nim udziału, co będzie przekładało się na satysfakcję
-* ograniczenie błędów implementacyjnych do minimum
-* prostota obsługi,
+* ograniczenie błędów implementacyjnych do minimum,
+* system będzie bardzo prosty w obsłudze,
 * cykliczny powrót do korzystania z naszego produktu (np. co wakacje),
 * efektywność pod względem wyglądu i możliwości.
 
