@@ -4,6 +4,12 @@
 
 osoba zajmująca się przygotowaniem wydarzenia
 
+# S
+
+### samodokumentujący się kod 
+
+taki, którego obiekty i wywoływane na nich metody czyta się jak poprawnie gramatyczne zdania, dzięki czemu programista nie musi się zastanawiać co dana metoda robi
+
 # W
 
 ### wydarzenie
