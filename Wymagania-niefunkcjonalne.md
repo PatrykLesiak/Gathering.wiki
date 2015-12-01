@@ -70,7 +70,7 @@ W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane
 
 # Problemy i ryzyka
 
-* istnieje mała szansa na powstanie podobnego systemu przed ukończeniem prac nad naszym systemem,
-* zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego
-* konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników,
-* konieczność używania zewnętrznych systemów płatniczych.
+1. Istnieje mała szansa na powstanie podobnego systemu przed ukończeniem prac nad naszym systemem,
+2. Zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego
+3. Konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników,
+4. Konieczność używania zewnętrznych systemów płatniczych stwarza ryzyko braku dopasowania danych wymaganych dla systemów płatniczych.
