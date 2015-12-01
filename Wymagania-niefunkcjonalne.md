@@ -37,14 +37,6 @@ Zadaniem systemu będzie powiadomienie organizatora o przekroczeniu bądź rych�
 
 * nie są brane pod uwagę rozwiązania płatne dla projektów komercyjnych
 
-ograniczenia wybranych technologii:
-
-* Java EE wersja 7.0
-* HTML 5
-* CSS 3
-* JAVA DB
-* JavaScript
-
 # Dostępność, wydajność, niezawodność
 
 Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, co zwiększa dostępność rozwiązania do maksimum. System będzie w stanie obsłużyć wielu użytkowników jednocześnie, przy jednoczesnym ograniczeniu do maksymalnej prędkości łącza. Dokładna ilość operacji przeprowadzanych w jednym momencie nie została jeszcze określona.
