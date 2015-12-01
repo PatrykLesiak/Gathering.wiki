@@ -8,6 +8,13 @@ Wyróżnia się trzy warstwy aplikacji:
 # Wykorzystywane biblioteki i gotowe komponenty
 
 * bootstrap - biblioteka javascript służąca do kontroli skalowalności stron internetowych
+* Java EE wersja 7.0
+* JPA
+* JSF
+* HTML 5
+* CSS 3
+* JAVA DB
+* JavaScript
 
 # Model danych
 
