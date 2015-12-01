@@ -2,6 +2,8 @@
 
 ## Zapisanie użytkownika na istniejące wydarzenie
 
+#### Priorytet: Wysoki
+
 #### 1.1. Opis przypadku użycia
 
 Zalogowany użytkownik może wyrazić chęć uczestnictwa w utworzonym wydarzeniu organizatora. Dzięki tej funkcjonalności organizator będzie wiedział o zainteresowaniu danym wydarzeniem oraz poinformuje uczestników o sposobie płatności czy aktualnościach związanych z wydarzeniem. 
@@ -76,6 +78,8 @@ brak
 # 2. UC 2
 
 ## Utworzenie wydarzenia przez organizatora
+
+#### Priorytet: Wysoki
 
 #### 2.1. Opis przypadku użycia
 
