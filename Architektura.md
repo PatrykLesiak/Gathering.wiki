@@ -7,7 +7,7 @@ Wyróżnia się trzy warstwy aplikacji:
 
 # Wykorzystywane biblioteki i gotowe komponenty
 
-* bootstrap - biblioteka javascript służąca do kontroli skalowalności stron internetowych
+* [Bootstrap](http://getbootstrap.com/) - biblioteka javascript służąca do kontroli skalowalności stron internetowych
 * Java EE wersja 7.0
 * JPA
 * JSF
@@ -29,8 +29,8 @@ Serwis internetowy korzysta z bazy danych zapisanej na dysku serwera aplikacji.
 
 #### 2. Testowanie automatyczne
 Proces automatyzacji testów oprzemy o:
-* [Travis-CI](https://travis-ci.org/)
-* [Coveralls](https://coveralls.io/)
+* [Travis-CI](https://travis-ci.org/) - narzędzie do testowania programu,
+* [Coveralls](https://coveralls.io/) - narzędzie do sprawdzenie pokrycia testami
 
 #### 3. Serwis będzie testowany przez testerów nieuczestniczących bezpośrednio w projekcie.
 
