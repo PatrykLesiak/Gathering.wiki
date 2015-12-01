@@ -5,28 +5,28 @@
 
 # Reguły biznesowe
 
-#### Obowiązujące prawo dotyczące ochrony danych osobowych:
-Konieczność stosowania ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych jest przerzucona na odbiorcę produktu - organizatora (tj. hotel, biuro podróży itd.)
+#### 1. Obowiązujące prawo dotyczące ochrony danych osobowych:
+1.1. Konieczność stosowania ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych jest przerzucona na odbiorcę produktu - organizatora (tj. hotel, biuro podróży itd.)
 
-#### Dla biur podróży:
-Obecnie uczestnicy wyjazdów (w tym zagranicznych) organizowanych przez biura podróży zmuszeni są zabrać ze sobą dodatkową ilość gotówki w lokalnej walucie, którą pierwszego lub drugiego dnia opłacają wycieczki fakultatywne poprzez przekazanie gotówki rezydentom oraz wpisanie się na listę.
+#### 2. Dla biur podróży:
+2.1.Obecnie uczestnicy wyjazdów (w tym zagranicznych) organizowanych przez biura podróży zmuszeni są zabrać ze sobą dodatkową ilość gotówki w lokalnej walucie, którą pierwszego lub drugiego dnia opłacają wycieczki fakultatywne poprzez przekazanie gotówki rezydentom oraz wpisanie się na listę.
 
 Nasz system zapewnia brak konieczności posiadania przy sobie gotówki w trakcie wycieczek oraz zapewnia automatyzację procesu zapisu. Nie jest wymagana obecność rezydenta.
 
-#### Dla hoteli:
-Zapisu na uroczystości, zabawy z animatorami, bale, spotkania dokonuje się w recepcji za pośrednictwem recepcjonisty/recepcjonistki.
+#### 3. Dla hoteli:
+3.1. Zapisu na uroczystości, zabawy z animatorami, bale, spotkania dokonuje się w recepcji za pośrednictwem recepcjonisty/recepcjonistki.
 
 Dzięki dostarczonemu systemowi nastąpi automatyzacja procesu zapisu na wydarzenia poprzez możliwość skorzystania z własnego, bądź udostępnionego przez hotel urządzania mobilnego. Nie jest wymagana obecność pracowników hotelu.
 
-#### Dla kół naukowych:
-Obecnie istnieje konieczność wypełniania dokładnych danych osobowych uczestników wycieczek przez organizatora w celu otrzymania dofinansowania z uczelni.
+#### 4. Dla kół naukowych:
+4.1. Obecnie istnieje konieczność wypełniania dokładnych danych osobowych uczestników wycieczek przez organizatora w celu otrzymania dofinansowania z uczelni.
 
 System tworzy listę automatycznie na podstawie danych osób, które zapisały się na wydarzenie. Jest to ułatwienie pracy organizatora.
 
-#### Dla organizatorów imprez masowych i kulturalnych:
-Obecnie przy organizacju dużych eventów w przestrzeni zamkniętej (zgromadzenia powyżej 500 osób) należy powiadomić policję, której zadaniem jest ewentualna pomoc w zabezpieczeniu imprezy.
+#### 5. Dla organizatorów imprez masowych i kulturalnych:
+5.1. Obecnie przy organizacju dużych eventów w przestrzeni zamkniętej (zgromadzenia powyżej 500 osób) należy powiadomić policję, której zadaniem jest ewentualna pomoc w zabezpieczeniu imprezy.
 
-Zgromadzenia publiczne - definiowane jako jako zgrupowanie co najmniej 15 osób, zwołane w celu wspólnych obrad lub w celu wspólnego wyrażenia stanowiska - zgodnie z przepisami polskiej Konstytucji muszą być zgłoszone na maksimum 30 dni do minimum 3 dni przez rozpoczęciem zgromadzenia do władz gminnych.
+5.2. Zgromadzenia publiczne - definiowane jako jako zgrupowanie co najmniej 15 osób, zwołane w celu wspólnych obrad lub w celu wspólnego wyrażenia stanowiska - zgodnie z przepisami polskiej Konstytucji muszą być zgłoszone na maksimum 30 dni do minimum 3 dni przez rozpoczęciem zgromadzenia do władz gminnych.
 
 Zadaniem systemu będzie powiadomienie organizatora o przekroczeniu bądź rychłej możliwości przekroczenia dopuszczalnej ilości osób w przestrzeniach zamkniętych lub publicznych, które mogłyby wymagać dodatkowych działań ze strony organizatora. W przyszłości planowana jest automatyzacja procesu powiadamiania - poprzez przygotowanie i wypełnienie odpowiednich dokumentów za organizatora z możliwością wydruku.
 
