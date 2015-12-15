@@ -46,29 +46,6 @@ Wypełnienie pól formularza logowania i potwierdzenie wysłania danych do weryf
 Serwer aplikacyjny zapisuje w sesji informację o statusie rozpoznania użytkownika.
 
 # US 3
-**Jako:** Zalogowany użytkownik.
-
-**Chcę:** Zapisać się na wydarzenie.
-
-**Aby:** Móc w nim uczestniczyć.
-***
-**Warunki początkowe**
-
-Zalogowany użytkownik jest nie zapisany na konkretne wydarzenie.
-
-**Częstotliwość wykonania**
-
-500 razy dziennie.
-
-**Wyzwalacz**
-
-Kliknięcie przycisku dołączenia do wydarzenia.
-
-**Warunki końcowe**
-
-Użytkownik jest zapisany na wydarzenie.
-
-# US 4
 **Jako:** Zalogowany użytkownik - organizator, uczestnik.
 
 **Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
@@ -91,7 +68,7 @@ Przycisk w panelu sterowania użytkownika.
 
 Strona z nowym wydarzeniem jest dostępna dla wybranych użytkowników serwisu.
 
-# US 5
+# US 4
 **Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Przeglądać wszystkie wydarzenia.
@@ -113,6 +90,49 @@ Wejście na stronę z listą wydarzeń.
 **Warunki końcowe**
 
 Wyświetlone są wszystkie wydarzenia.
+
+# US 5
+**Jako:** Zalogowany użytkownik.
+
+**Chcę:** Zapisać się na wydarzenie.
+
+**Aby:** Móc w nim uczestniczyć.
+***
+**Warunki początkowe**
+
+Zalogowany użytkownik jest nie zapisany na konkretne wydarzenie.
+
+**Częstotliwość wykonania**
+
+500 razy dziennie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku dołączenia do wydarzenia.
+
+**Warunki końcowe**
+
+Użytkownik jest zapisany na wydarzenie.
+
+# US 9
+**Jako:** Użytkownik serwisu.
+
+**Chcę:** Definiować filtry wyświetlanych wydarzeń.
+
+**Aby:** Zobaczyć tylko interesujące mnie wydarzenia.
+***
+
+**Częstotliwość wykonania**
+
+30 000 razy dziennie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku definiowania filtru dla listy wydarzeń.
+
+**Warunki końcowe**
+
+Lista wyświetlanych wydarzeń zawiera tylko te pasujące do reguł filtru.
 
 # US 5
 **Jako:** Organizator.
@@ -182,26 +202,6 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 **Warunki końcowe**
 
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
-
-# US 9
-**Jako:** Użytkownik serwisu.
-
-**Chcę:** Definiować filtry wyświetlanych wydarzeń.
-
-**Aby:** Zobaczyć tylko interesujące mnie wydarzenia.
-***
-
-**Częstotliwość wykonania**
-
-30 000 razy dziennie.
-
-**Wyzwalacz**
-
-Kliknięcie przycisku definiowania filtru dla listy wydarzeń.
-
-**Warunki końcowe**
-
-Lista wyświetlanych wydarzeń zawiera tylko te pasujące do reguł filtru.
 
 # US 10
 **Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
