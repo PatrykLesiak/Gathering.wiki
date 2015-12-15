@@ -11,7 +11,7 @@ Użytkownik nie posiada zarejestrowanego konta w serwisie.
 
 **Częstotliwość wykonania**
 
-Na początku do 10 razy dziennie, potem stopniowo coraz więcej, w najlepszym momencie około 100 razy dziennie.
+Na początku do 5 razy dziennie, potem stopniowo coraz więcej, w najlepszym momencie około 20 razy dziennie.
 
 **Wyzwalacz**
 
@@ -35,7 +35,7 @@ Użytkownik posiada zarejestrowane konto w serwisie i nie jest zalogowany.
 
 **Częstotliwość wykonania**
 
-10000 razy dziennie.
+Na początku około 50 razy dziennie, potem około 500 razy dziennie.
 
 **Wyzwalacz**
 
@@ -58,7 +58,7 @@ Użytkownik nie posiada podobnego wydarzenia przypisanego do swojego konta.
 
 **Częstotliwość wykonania**
 
-30 razy dziennie.
+Około 10 razy dziennie.
 
 **Wyzwalacz**
 
@@ -81,7 +81,7 @@ Wydarzenia nie są wyświetlone.
 
 **Częstotliwość wykonania**
 
-30 000 razy dziennie.
+Około 5000 razy dziennie.
 
 **Wyzwalacz**
 
@@ -104,7 +104,7 @@ Zalogowany użytkownik jest nie zapisany na konkretne wydarzenie.
 
 **Częstotliwość wykonania**
 
-500 razy dziennie.
+100 razy dziennie.
 
 **Wyzwalacz**
 
@@ -115,7 +115,7 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 Użytkownik jest zapisany na wydarzenie.
 
 # US 6
-**Jako:** Użytkownik serwisu.
+**Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Definiować filtry wyświetlanych wydarzeń.
 
@@ -124,7 +124,7 @@ Użytkownik jest zapisany na wydarzenie.
 
 **Częstotliwość wykonania**
 
-30 000 razy dziennie.
+50 razy dziennie.
 
 **Wyzwalacz**
 
@@ -147,7 +147,7 @@ Organizator nie posiada podobnego wydarzenia przypisanego do swojego konta.
 
 **Częstotliwość wykonania**
 
-5 razy dziennie.
+2 razy dziennie.
 
 **Wyzwalacz**
 
@@ -158,7 +158,7 @@ Przycisk w panelu sterowania organizatora.
 Strona z nowym wydarzeniem jest dostępna dla wszystkich użytkowników serwisu.
 
 # US 8
-**Jako:** Zalogowany użytkownik prywatny.
+**Jako:** Zalogowany użytkownik(uczestnik, członek).
 
 **Chcę:** Zapłacić za wydarzenie płatne.
 
@@ -170,7 +170,7 @@ Użytkownik prywatny wyraził chęć wzięcia udziału w płatnym wydarzeniu, al
 
 **Częstotliwość wykonania**
 
-50 razy dziennie.
+10 razy dziennie.
 
 **Wyzwalacz**
 
@@ -181,7 +181,7 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
 # US 9
-**Jako:** Zalogowany użytkownik (osoba prywatna, publiczna).
+**Jako:** Zalogowany użytkownik (uczestnik organizator).
 
 **Chcę:** Odwołać bezpłatne wydarzenie.
 
