@@ -180,144 +180,6 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
-# US 5
-**Jako:** Organizator.
-
-**Chcę:** Odpowiedzieć na komentarz użytkownika.
-
-**Aby:** Odnieść się do jego treści.
-***
-**Warunki początkowe**
-
-Użytkownik wystawił słowny komentarz do wydarzenia.
-
-**Częstotliwość wykonania**
-
-50 razy dziennie.
-
-**Wyzwalacz**
-
-Przycisk koło danego komentarza komentarza.
-
-**Warunki końcowe**
-
-Komentarz organizatora znajduje się pod konkretnym komentarzem użytkownika i jest dostępny dla wszystkich innych użytkowników serwisu.
-
-# US 10
-**Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
-
-**Chcę:** Ocenić wydarzenie.
-
-**Aby:** Zachęcić/zniechęcić innych użytkowników do uczestnictwa w imprezach danego organizatora.
-***
-**Warunki początkowe**
-
-Użytkownik wziął udział w wydarzeniu, bądź wydarzenie zostało odwołane przez organizatora.
-
-**Częstotliwość wykonania**
-
-Raz na dwa dni.
-
-**Wyzwalacz**
-
-Kliknięcie przycisku oceń organizatora.
-
-**Warunki końcowe**
-
-Opinia użytkownika na temat organizatora jest zapisana.
-
-# US 11
-**Jako:** Administrator
-
-**Chcę:** Blokować konta użytkowników.
-
-**Aby:** Zapobiec nieodpowiedniemu wykorzystywania serwisu zgodnie z zasadami przyjętymi w regulaminie serwisu.
-***
-**Warunki początkowe**
-
-Użytkownik, którego administrator chce zablokować znajduje się jako zapis w bazie danych serwisu.
-
-**Częstotliwość wykonania**
-
-1 raz na tydzień.
-
-**Wyzwalacz**
-
-Wybranie odpowiedniej opcji z panelu sterowania administratora.
-
-**Warunki końcowe**
-
-Użytkownik zablokowany nie może podejmować żadnych działań związanych ze swoim kontem w serwisie.
-
-# US 12
-**Jako:** Administrator
-
-**Chcę:** Potwierdzić rejestracje organizatora - osoby publicznej.
-
-**Aby:** Zapobiec tworzeniu fikcyjnych kont organizatorów.
-***
-**Warunki początkowe**
-
-Wypełniony formularz rejestracyjny jest widoczny dla administratora.
-
-**Częstotliwość wykonania**
-
-2 razy dziennie.
-
-**Wyzwalacz**
-
-Wybranie zakładki z listą niezatwierdzonych formularzy rejestracyjnych.
-
-**Warunki końcowe**
-
-Administrator podejmuje decyzję, czy należy zatwierdzić rejestrację nowego organizatora w bazie danych.
-
-# US 13
-**Jako:** Administrator
-
-**Chcę:** Usuwać komentarze użytkowników.
-
-**Aby:** Cenzurować komentarze użytkowników.
-***
-**Warunki początkowe**
-
-Użytkownik napisał komentarz słowny do wydarzenia.
-
-**Częstotliwość wykonania**
-
-3 razy dziennie.
-
-**Wyzwalacz**
-
-Naciśnięcie przycisku usunięcia przy liście komentarzy.
-
-**Warunki końcowe**
-
-Wybrany komentarz nie jest widoczny dla użytkowników serwisu.
-
-# US 14
-**Jako:** Użytkownik będący osobą prywatną.
-
-**Chcę:** Zrezygnować z wydarzenia płatnego przed upływem terminu rezygnacji (termin ten ustalony jest przez organizatora).
-
-**Aby:** Otrzymać zwrot pieniędzy za bilet.
-***
-**Warunki początkowe**
-
-Użytkownik zapłacił za bilet.
-
-**Częstotliwość wykonania**
-
-3 razy dziennie.
-
-**Wyzwalacz**
-
-Kliknięcie przycisku rezygnacji z wydarzenia.
-
-**Warunki końcowe**
-
-Użytkownik nie bierze udziału w wydarzeniu.
-
 # US 15
 **Jako:** Zalogowany użytkownik (osoba prywatna, publiczna).
 
@@ -364,28 +226,166 @@ Raz na dwa dni.
 
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
-# US 17
-**Jako:** Zalogowana osoba prywatna.
+# US 14
+**Jako:** Użytkownik będący osobą prywatną.
 
-**Chcę:** Zmienić status swojego konta na pozwalające dodawać płatne wydarzenia.
+**Chcę:** Zrezygnować z wydarzenia płatnego przed upływem terminu rezygnacji (termin ten ustalony jest przez organizatora).
 
-**Aby:** Otrzymać pieniądze za płatne wydarzenia.
+**Aby:** Otrzymać zwrot pieniędzy za bilet.
 ***
 **Warunki początkowe**
 
-Użytkownik posiada konto, które nie posiada informacji potrzebnych do zapłacenia mu za wydarzenie.
+Użytkownik zapłacił za bilet.
 
 **Częstotliwość wykonania**
 
-Raz na trzy dni.
+3 razy dziennie.
 
 **Wyzwalacz**
 
-Kliknięcie przycisku zapisującego wymagane informacje w profilu użytkownika.
+Kliknięcie przycisku rezygnacji z wydarzenia.
 
 **Warunki końcowe**
 
-Użytkownik posiada konto pozwalające na dodawanie płatnych wydarzeń.
+Użytkownik nie bierze udziału w wydarzeniu.
+
+# US 19
+**Jako:** Zalogowany użytkownik, który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
+
+**Chcę:** Uzyskać kontakt do administratora systemu.
+
+**Aby:** Napisać wiadomość ze zgłoszeniem naruszenia regulaminu (wypełnienie odpowiedniego formularza).
+***
+**Warunki początkowe**
+
+Użytkownik nie dostał zwrotu pieniędzy od organizatora w wyznaczonym terminie.
+
+**Częstotliwość wykonania**
+
+Raz na tydzień.
+
+**Wyzwalacz**
+
+Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
+
+**Warunki końcowe**
+
+Administrator dostaje odpowiednią wiadomość.
+
+# US 12
+**Jako:** Administrator
+
+**Chcę:** Potwierdzić rejestracje organizatora - osoby publicznej.
+
+**Aby:** Zapobiec tworzeniu fikcyjnych kont organizatorów.
+***
+**Warunki początkowe**
+
+Wypełniony formularz rejestracyjny jest widoczny dla administratora.
+
+**Częstotliwość wykonania**
+
+2 razy dziennie.
+
+**Wyzwalacz**
+
+Wybranie zakładki z listą niezatwierdzonych formularzy rejestracyjnych.
+
+**Warunki końcowe**
+
+Administrator podejmuje decyzję, czy należy zatwierdzić rejestrację nowego organizatora w bazie danych.
+
+# US 10
+**Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
+
+**Chcę:** Ocenić wydarzenie.
+
+**Aby:** Zachęcić/zniechęcić innych użytkowników do uczestnictwa w imprezach danego organizatora.
+***
+**Warunki początkowe**
+
+Użytkownik wziął udział w wydarzeniu, bądź wydarzenie zostało odwołane przez organizatora.
+
+**Częstotliwość wykonania**
+
+Raz na dwa dni.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku oceń organizatora.
+
+**Warunki końcowe**
+
+Opinia użytkownika na temat organizatora jest zapisana.
+
+# US 5
+**Jako:** Organizator.
+
+**Chcę:** Odpowiedzieć na komentarz użytkownika.
+
+**Aby:** Odnieść się do jego treści.
+***
+**Warunki początkowe**
+
+Użytkownik wystawił słowny komentarz do wydarzenia.
+
+**Częstotliwość wykonania**
+
+50 razy dziennie.
+
+**Wyzwalacz**
+
+Przycisk koło danego komentarza komentarza.
+
+**Warunki końcowe**
+
+Komentarz organizatora znajduje się pod konkretnym komentarzem użytkownika i jest dostępny dla wszystkich innych użytkowników serwisu.
+
+# US 13
+**Jako:** Administrator
+
+**Chcę:** Usuwać komentarze użytkowników.
+
+**Aby:** Cenzurować komentarze użytkowników.
+***
+**Warunki początkowe**
+
+Użytkownik napisał komentarz słowny do wydarzenia.
+
+**Częstotliwość wykonania**
+
+3 razy dziennie.
+
+**Wyzwalacz**
+
+Naciśnięcie przycisku usunięcia przy liście komentarzy.
+
+**Warunki końcowe**
+
+Wybrany komentarz nie jest widoczny dla użytkowników serwisu.
+
+# US 11
+**Jako:** Administrator
+
+**Chcę:** Blokować konta użytkowników.
+
+**Aby:** Zapobiec nieodpowiedniemu wykorzystywania serwisu zgodnie z zasadami przyjętymi w regulaminie serwisu.
+***
+**Warunki początkowe**
+
+Użytkownik, którego administrator chce zablokować znajduje się jako zapis w bazie danych serwisu.
+
+**Częstotliwość wykonania**
+
+1 raz na tydzień.
+
+**Wyzwalacz**
+
+Wybranie odpowiedniej opcji z panelu sterowania administratora.
+
+**Warunki końcowe**
+
+Użytkownik zablokowany nie może podejmować żadnych działań związanych ze swoim kontem w serwisie.
 
 # US 18
 **Jako:** Zalogowany organizator wydarzenia.
@@ -410,25 +410,25 @@ Kliknięcie przycisku wysyłającego prośbę o unieważnienie oceny/komentarza.
 
 Użytkownik, który wystawił ocenę/komentarz dostaje prośbę o unieważnienie go.
 
-# US 19
-**Jako:** Zalogowany użytkownik, który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
+# US 17
+**Jako:** Zalogowana osoba prywatna.
 
-**Chcę:** Uzyskać kontakt do administratora systemu.
+**Chcę:** Zmienić status swojego konta na pozwalające dodawać płatne wydarzenia.
 
-**Aby:** Napisać wiadomość ze zgłoszeniem naruszenia regulaminu (wypełnienie odpowiedniego formularza).
+**Aby:** Otrzymać pieniądze za płatne wydarzenia.
 ***
 **Warunki początkowe**
 
-Użytkownik nie dostał zwrotu pieniędzy od organizatora w wyznaczonym terminie.
+Użytkownik posiada konto, które nie posiada informacji potrzebnych do zapłacenia mu za wydarzenie.
 
 **Częstotliwość wykonania**
 
-Raz na tydzień.
+Raz na trzy dni.
 
 **Wyzwalacz**
 
-Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
+Kliknięcie przycisku zapisującego wymagane informacje w profilu użytkownika.
 
 **Warunki końcowe**
 
-Administrator dostaje odpowiednią wiadomość.
+Użytkownik posiada konto pozwalające na dodawanie płatnych wydarzeń.
