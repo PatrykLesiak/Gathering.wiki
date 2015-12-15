@@ -423,7 +423,7 @@ Użytkownik posiada konto, które nie posiada informacji potrzebnych do zapłace
 
 **Częstotliwość wykonania**
 
-Raz na trzy dni.
+Raz na tydzień.
 
 **Wyzwalacz**
 
