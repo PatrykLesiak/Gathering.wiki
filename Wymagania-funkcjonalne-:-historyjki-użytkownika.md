@@ -23,7 +23,7 @@ W bazie danych systemu istnieje wpis o nowym użytkowniku.
 
 
 # US 2
-**Jako:** Niezalogowany użytkownik użytkownik.
+**Jako:** Niezalogowany użytkownik.
 
 **Chcę:** Zalogować się w serwisie.
 
@@ -69,7 +69,7 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 Użytkownik jest zapisany na wydarzenie.
 
 # US 4
-**Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator).
+**Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Przeglądać wszystkie wydarzenia.
 
