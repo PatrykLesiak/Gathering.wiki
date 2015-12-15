@@ -69,6 +69,29 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 Użytkownik jest zapisany na wydarzenie.
 
 # US 4
+**Jako:** Zalogowany użytkownik - organizator, uczestnik.
+
+**Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
+
+**Aby:** Umożliwić zapisy na wydarzenie.
+***
+**Warunki początkowe**
+
+Użytkownik nie posiada podobnego wydarzenia przypisanego do swojego konta.
+
+**Częstotliwość wykonania**
+
+30 razy dziennie.
+
+**Wyzwalacz**
+
+Przycisk w panelu sterowania użytkownika.
+
+**Warunki końcowe**
+
+Strona z nowym wydarzeniem jest dostępna dla wybranych użytkowników serwisu.
+
+# US 5
 **Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Przeglądać wszystkie wydarzenia.
@@ -136,29 +159,6 @@ Przycisk w panelu sterowania organizatora.
 **Warunki końcowe**
 
 Strona z nowym wydarzeniem jest dostępna dla wszystkich użytkowników serwisu.
-
-# US 7
-**Jako:** Zalogowany użytkownik - osoba prywatna.
-
-**Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
-
-**Aby:** Umożliwić zapisy na wydarzenie.
-***
-**Warunki początkowe**
-
-Użytkownik nie posiada podobnego wydarzenia przypisanego do swojego konta.
-
-**Częstotliwość wykonania**
-
-30 razy dziennie.
-
-**Wyzwalacz**
-
-Przycisk w panelu sterowania użytkownika.
-
-**Warunki końcowe**
-
-Strona z nowym wydarzeniem jest dostępna dla wybranych użytkowników serwisu.
 
 # US 8
 **Jako:** Zalogowany użytkownik prywatny.
