@@ -46,7 +46,7 @@ Wypełnienie pól formularza logowania i potwierdzenie wysłania danych do weryf
 Serwer aplikacyjny zapisuje w sesji informację o statusie rozpoznania użytkownika.
 
 # US 3
-**Jako:** Zalogowany użytkownik - organizator, uczestnik.
+**Jako:** Zalogowany użytkownik - organizator, członek.
 
 **Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
 
@@ -92,7 +92,7 @@ Wejście na stronę z listą wydarzeń.
 Wyświetlone są wszystkie wydarzenia.
 
 # US 5
-**Jako:** Zalogowany użytkownik.
+**Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zapisać się na wydarzenie.
 
@@ -158,7 +158,7 @@ Przycisk w panelu sterowania organizatora.
 Strona z nowym wydarzeniem jest dostępna dla wszystkich użytkowników serwisu.
 
 # US 8
-**Jako:** Zalogowany użytkownik(uczestnik, członek).
+**Jako:** Zalogowany użytkownik (uczestnik, członek).
 
 **Chcę:** Zapłacić za wydarzenie płatne.
 
@@ -181,7 +181,7 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
 # US 9
-**Jako:** Zalogowany użytkownik (uczestnik organizator).
+**Jako:** Zalogowany użytkownik (członek, organizator).
 
 **Chcę:** Odwołać bezpłatne wydarzenie.
 
@@ -193,7 +193,7 @@ Użytkownicy są zapisani na wydarzenie bezpłatne, a organizator chce je odwoł
 
 **Częstotliwość wykonania**
 
-10 razy dziennie.
+2 razy dziennie.
 
 **Wyzwalacz**
 
@@ -204,9 +204,9 @@ Kliknięcie przycisku odwołania wydarzenia.
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
 # US 10
-**Jako:** Zalogowany użytkownik (osoba publiczna).
+**Jako:** Zalogowany użytkownik (organizator).
 
-**Chcę:** Anulować istniejące wydarzenie.
+**Chcę:** Anulować istniejące wydarzenie płatne.
 
 **Aby:** Powiadomić użytkowników o odwołaniu wydarzenia oraz uzyskać informację potrzebne do zwrotów przelewów.
 ***
@@ -227,7 +227,7 @@ Raz na dwa dni.
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
 # US 11
-**Jako:** Użytkownik będący osobą prywatną.
+**Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zrezygnować z wydarzenia płatnego przed upływem terminu rezygnacji (termin ten ustalony jest przez organizatora).
 
