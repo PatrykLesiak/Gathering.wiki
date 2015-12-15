@@ -134,29 +134,6 @@ Kliknięcie przycisku definiowania filtru dla listy wydarzeń.
 
 Lista wyświetlanych wydarzeń zawiera tylko te pasujące do reguł filtru.
 
-# US 5
-**Jako:** Organizator.
-
-**Chcę:** Odpowiedzieć na komentarz użytkownika.
-
-**Aby:** Odnieść się do jego treści.
-***
-**Warunki początkowe**
-
-Użytkownik wystawił słowny komentarz do wydarzenia.
-
-**Częstotliwość wykonania**
-
-50 razy dziennie.
-
-**Wyzwalacz**
-
-Przycisk koło danego komentarza komentarza.
-
-**Warunki końcowe**
-
-Komentarz organizatora znajduje się pod konkretnym komentarzem użytkownika i jest dostępny dla wszystkich innych użytkowników serwisu.
-
 # US 6
 **Jako:** Zalogowany użytkownik - organizator.
 
@@ -202,6 +179,29 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 **Warunki końcowe**
 
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
+
+# US 5
+**Jako:** Organizator.
+
+**Chcę:** Odpowiedzieć na komentarz użytkownika.
+
+**Aby:** Odnieść się do jego treści.
+***
+**Warunki początkowe**
+
+Użytkownik wystawił słowny komentarz do wydarzenia.
+
+**Częstotliwość wykonania**
+
+50 razy dziennie.
+
+**Wyzwalacz**
+
+Przycisk koło danego komentarza komentarza.
+
+**Warunki końcowe**
+
+Komentarz organizatora znajduje się pod konkretnym komentarzem użytkownika i jest dostępny dla wszystkich innych użytkowników serwisu.
 
 # US 10
 **Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
