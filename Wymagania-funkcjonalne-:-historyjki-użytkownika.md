@@ -1,3 +1,5 @@
+User stories posortowane są według ich priorytetów. US o największym priorytecie ma indeks 1 (US1), natomiast najmniejszy priorytet ma US19.
+
 # US 1
 **Jako:** Niezarejestrowany użytkownik.
 
