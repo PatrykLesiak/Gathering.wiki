@@ -46,7 +46,7 @@ Wypełnienie pól formularza logowania i potwierdzenie wysłania danych do weryf
 Serwer aplikacyjny zapisuje w sesji informację o statusie rozpoznania użytkownika.
 
 # US 3
-**Jako:** Zalogowany użytkownik - organizator, członek.
+**Jako:** Zalogowany użytkownik - członek.
 
 **Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
 
@@ -181,7 +181,7 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
 # US 9
-**Jako:** Zalogowany użytkownik (członek, organizator).
+**Jako:** Zalogowany użytkownik (członek).
 
 **Chcę:** Odwołać bezpłatne wydarzenie.
 
