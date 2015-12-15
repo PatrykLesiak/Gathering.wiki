@@ -250,7 +250,7 @@ Kliknięcie przycisku rezygnacji z wydarzenia.
 Użytkownik nie bierze udziału w wydarzeniu.
 
 # US 12
-**Jako:** Zalogowany użytkownik, który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
+**Jako:** Zalogowany użytkownik (członek, uczestnik), który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
 
 **Chcę:** Uzyskać kontakt do administratora systemu.
 
@@ -275,7 +275,7 @@ Administrator dostaje odpowiednią wiadomość.
 # US 13
 **Jako:** Administrator
 
-**Chcę:** Potwierdzić rejestracje organizatora - osoby publicznej.
+**Chcę:** Potwierdzić rejestracje organizatora.
 
 **Aby:** Zapobiec tworzeniu fikcyjnych kont organizatorów.
 ***
@@ -296,7 +296,7 @@ Wybranie zakładki z listą niezatwierdzonych formularzy rejestracyjnych.
 Administrator podejmuje decyzję, czy należy zatwierdzić rejestrację nowego organizatora w bazie danych.
 
 # US 14
-**Jako:** Zalogowany użytkownik, który wziął udział bądź potwierdził chęć udziału w wydarzeniu, które zostało odwołane.
+**Jako:** Zalogowany użytkownik (uczestnik, członek), który wziął udział w wydarzeniu, które odbyło się.
 
 **Chcę:** Ocenić wydarzenie.
 
@@ -308,7 +308,7 @@ Użytkownik wziął udział w wydarzeniu, bądź wydarzenie zostało odwołane p
 
 **Częstotliwość wykonania**
 
-Raz na dwa dni.
+5 razy dziennie.
 
 **Wyzwalacz**
 
@@ -331,7 +331,7 @@ Użytkownik wystawił słowny komentarz do wydarzenia.
 
 **Częstotliwość wykonania**
 
-50 razy dziennie.
+Raz na dwa dni.
 
 **Wyzwalacz**
 
@@ -354,7 +354,7 @@ Użytkownik napisał komentarz słowny do wydarzenia.
 
 **Częstotliwość wykonania**
 
-3 razy dziennie.
+1 raz dziennie.
 
 **Wyzwalacz**
 
@@ -411,7 +411,7 @@ Kliknięcie przycisku wysyłającego prośbę o unieważnienie oceny/komentarza.
 Użytkownik, który wystawił ocenę/komentarz dostaje prośbę o unieważnienie go.
 
 # US 19
-**Jako:** Zalogowana osoba prywatna.
+**Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zmienić status swojego konta na pozwalające dodawać płatne wydarzenia.
 
