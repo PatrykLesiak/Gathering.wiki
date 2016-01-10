@@ -8,3 +8,5 @@
 ![Entities](https://dl.dropboxusercontent.com/u/155164190/entities.png)
 
 # Powiązania między klasami
+* Linie reprezentują zależności (zwykle reprezentowane przez linie przerywane) pomiędzy klasami modelu, kontrolerów i bazy danych.
+![Connections](https://dl.dropboxusercontent.com/u/155164190/connections.png)
