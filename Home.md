@@ -19,7 +19,4 @@ Uczestnicy eventów dostają możliwość przeglądania wszystkich dostępnych w
 Będą zadowoleni z możliwości kontrolowania terminów spotkań i wydarzeń, na których chcą się pojawić.
 Praca z produktem da możliwość oceny danego eventu, wyrażenia chęci otrzymania gadżetów oraz przede wszystkim brak konieczności opłacania wycieczek gotówką.
 Dzięki obsłudze kontroli konfliktów klienci nigdy nie będą musieli pojawić się w dwóch miejscach jednocześnie.
-
 ![Logo](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy.png)
-![Logo2](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy2.png)
-![Logo3](https://dl.dropboxusercontent.com/u/155164190/Bez%20nazwy3.png)
