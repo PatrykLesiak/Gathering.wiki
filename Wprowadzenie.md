@@ -65,9 +65,14 @@ Utworzenie aplikacji webowej opartej na organizacji i zarządzaniu wydarzeniami 
 * 03/11/2015 - zakończenie przygotowania wymagań projektu wraz z głównymi scenariuszami
 * 10/11/2015 - postawienie zarysu projektu w repozytorium GitHub
 * 24/11/2015 - zakończenie przygotowywania dokumentacji wstępnej
-* 22/12/2015 - koniec implementacji dema projektu
-* 22/12/2015 - weryfikacja wymagań klienta
-* 31/12/2015 - zakończenie tworzenia dokumentacji użytkownika
-* 12/01/2016 - czas na ewentualne zmiany
+* 15/12/2015 - weryfikacja wymagań klienta
+* 08/01/2016 - koniec implementacji dema projektu
+* 10/01/2016 - napisanie unit testów oraz testów automatycznych w przeglądarce
 * 12/01/2016 - zakończenie tworzenia dokumentacji projektu
-* 19/01/2016 - oddanie gotowego projektu
+* 12/01/2016 - oddanie dema projektu
+
+* 30/01/2016 - zakończenie tworzenia dokumentacji użytkownika
+* 15/02/2016 - 70% pokrycie testami
+* 01/06/2016 - realizacja wszystkich przypadków użycia
+* 01/07/2016 - 100% pokrycie testami
+* 05/07/2016 - oddanie gotowego projektu
