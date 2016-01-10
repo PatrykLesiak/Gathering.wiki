@@ -41,4 +41,6 @@ W późniejszym etapie projektu także o:
 
 # Problemy i ryzyka
 
-1. Problem z dopisywaniem błędnych treści do bazy danych przez automatyczne testy - problem zostanie rozwiązany poprzez testowanie automatyczne na specjalnie wydzielonej bazie danych
+| Lp. | Problem / Ryzyko | Działanie |
+|-----|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| 1. | Problem z dopisywaniem błędnych treści do bazy danych przez automatyczne testy | zostanie rozwiązany poprzez testowanie automatyczne na specjalnie wydzielonej bazie danych |
