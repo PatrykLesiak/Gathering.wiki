@@ -61,9 +61,10 @@ Aplikacja webowa będzie dostępna przez dowolną przeglądarkę internetową, c
 W przypadku produktu spersonalizowanego wsparcie dla klientów będzie udzielane przez okres dziesięciu lat od daty wdrożenia. Natomiast w przypadku zwykłej wersji aplikacji wsparcie to będzie udzielane przez cały okres istnienia jej na rynku.
 
 # Problemy i ryzyka
-
-1. Istnieje mała szansa na powstanie podobnego systemu przed ukończeniem prac nad naszym systemem,
-2. Zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego
-3. Konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników,
-4. Konieczność używania zewnętrznych systemów płatniczych stwarza ryzyko braku dopasowania danych wymaganych dla systemów płatniczych,
-5. Może się okazać, że w tym samym czasie z systemu będzie korzystać bardzo duża liczba użytkowników i akcje, które będą chcieli wykonać przeciążą system.
+| Lp. | Problem / Ryzyko | Działanie |
+|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1. | Istnieje mała szansa na powstanie podobnego systemu przed ukończeniem prac nad naszym systemem, | Sprawdzanie rynku podobnych rozwiązań przez cały okres tworzenia projektu. |
+| 2. | Zdecydowanie większe prawdopodobieństwo istnieje na powstanie kolejnych konkurencyjnych produktów po uruchomieniu naszego, | Ewentualna konkurencyjność cenowa z późniejszymi rozwiązaniami. |
+| 3. | Konieczność przetrzymywania w bazie danych osobowych stwarza duże prawdopodobieństwo ataku hakerów chcących wykraść dane użytkowników, | Przerzucenie odpowiedzialności za przetrzymywanie bazy danych na podmioty korzystające z rozwiązania Gathering. |
+| 4. | Konieczność używania zewnętrznych systemów płatniczych stwarza ryzyko braku dopasowania danych wymaganych dla systemów płatniczych, | Dopasowanie danych do zewnętrznych systemów płatniczych już po wyborze systemu, który w największym stopniu będzie odpowiadał potrzebom klienta, przy jednoczesnym utrzymaniu kryterium cenowego. |
+| 5. | Może się okazać, że w tym samym czasie z systemu będzie korzystać bardzo,duża liczba użytkowników i akcje, które będą chcieli wykonać przeciążą,system. | Przed wypuszczeniem gotowego produktu na rynek przeprowadzenie intensywnych testów wydajnościowych systemu |
