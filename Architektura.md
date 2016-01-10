@@ -24,11 +24,16 @@ Serwis internetowy korzysta z bazy danych zapisanej na dysku serwera aplikacji.
 
 #### 1. Testowanie ręczne
 * Unit testy
-* Testy wydajnościowe
 * Testy integralności
+
+W późniejszym etapie projektu także:
+* Testy wydajnościowe
 
 #### 2. Testowanie automatyczne
 Proces automatyzacji testów oprzemy o:
+* [Selenium](http://www.seleniumhq.org/) - narzędzie do automatyzacji testów w przeglądarce internetowej,
+
+W późniejszym etapie projektu także o:
 * [Travis-CI](https://travis-ci.org/) - narzędzie do testowania programu,
 * [Coveralls](https://coveralls.io/) - narzędzie do sprawdzenie pokrycia testami
 
@@ -36,4 +41,4 @@ Proces automatyzacji testów oprzemy o:
 
 # Problemy i ryzyka
 
-* zostaną dodane w trakcie implementacji
+1) Problem z dopisywaniem błędnych treści do bazy danych przez automatyczne testy - problem zostanie rozwiązany poprzez testowanie automatyczne na specjalnie wydzielonej bazie danych
