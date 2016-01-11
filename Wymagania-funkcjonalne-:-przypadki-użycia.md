@@ -44,12 +44,12 @@ Wyzwalaczem procedur prowadzących do zapisu użytkownika w bazie danych jest wy
 
 #### 1.9. Warunki końcowe
 
-Użytkownik jest zapisany w bazie danych jako uczestnik wydarzenia danego organizatora. Istnieje również zapis o potwierdzeniu wpłaty przez użytkownika oraz potwierdzenie wydania potwierdzenia (biletu) użytkownikowi. 
+Użytkownik jest zapisany w bazie danych jako uczestnik wydarzenia danego organizatora. Istnieje również zapis o potwierdzeniu wpłaty przez użytkownika oraz potwierdzenie wydania potwierdzenia (biletu) użytkownikowi. Dodatkowo do użytkownika wysłany został email z potwierdzeniem dokonania zapisu.  
 
 #### 1.10. Scenariusz główny
 
-Zalogowany użytkownik (organizator) tworzy własne wydarzenie. Użytkownicy, którzy chcą się na nie zapisać muszą być zalogowani w celu dołączenia do wydarzenia. 
-Po potwierdzeniu uczestnictwa przez użytkownika organizator dostaje informację o osobie deklarującej chęć udziału. Użytkownik otrzymuje automatyczne powiadomienie na swoje konto o potwierdzeniu zapisu oraz innych informacjach organizatora.
+Użytkownicy, którzy chcą się na nie zapisać muszą być zalogowani w celu dołączenia do wydarzenia. 
+Po potwierdzeniu uczestnictwa przez użytkownika organizator dostaje informację o osobie deklarującej chęć udziału. Użytkownik otrzymuje automatyczne powiadomienie drogą mailową o potwierdzeniu zapisu oraz innych informacjach organizatora.
 
 #### 1.11. Scenariusze alternatywne
 
@@ -124,7 +124,7 @@ W bazie danych istnieje wpis na temat nowego wydarzenia. Wydarzenie pojawia się
 
 #### 2.10. Scenariusz główny
 
-Zalogowany użytkownik (organizator) tworzy własne wydarzenie. W trakcie tego procesu ustala dane, które będą mu potrzebne w formularzu zapisu. Po wciśnięciu przycisku potwierdzającego utworzenie wydarzenia otrzymuje link do formularza zapisu - do przekazania chętnym. Na swoim koncie ma dostęp do informacji o uczestnikach wraz z danymi o które prosił w formularzu, statusem płatności i oceną od użytkownika po odbyciu się wydarzenia.
+Zalogowany użytkownik (organizator) tworzy własne wydarzenie. W trakcie tego procesu ustala dane, które będą mu potrzebne w formularzu zapisu. Po wciśnięciu przycisku potwierdzającego utworzenie wydarzenia otrzymuje link do formularza zapisu - do przekazania chętnym. Na swoim koncie ma dostęp do informacji o uczestnikach wraz z danymi o które prosił w formularzu, statusem płatności i oceną od użytkownika po odbyciu się wydarzenia. Organizator może wygenerować plik excela z nazwą wydarzenia oraz listą osób zapisanych na to wydarzenie.
 
 #### 2.11. Scenariusze alternatywne
 
