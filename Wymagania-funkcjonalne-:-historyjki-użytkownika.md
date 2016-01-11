@@ -1,30 +1,7 @@
 User stories posortowane są według ich priorytetów. US o największym priorytecie ma indeks 1 (US1), natomiast najmniejszy priorytet ma US20.
 
+
 # US 1
-**Jako:** Niezarejestrowany użytkownik.
-
-**Chcę:** Zarejestrować się w serwisie.
-
-**Aby:** Mieć możliwość logowania się potwierdzając swoją tożsamość.
-***
-**Warunki początkowe**
-
-Użytkownik nie posiada zarejestrowanego konta w serwisie.
-
-**Częstotliwość wykonania**
-
-Na początku do 5 razy dziennie, potem stopniowo coraz więcej, w najlepszym momencie około 20 razy dziennie.
-
-**Wyzwalacz**
-
-Kliknięcie przycisku do rejestracji nowego użytkownika.
-
-**Warunki końcowe**
-
-W bazie danych systemu istnieje wpis o nowym użytkowniku.
-
-
-# US 2
 **Jako:** Niezalogowany użytkownik.
 
 **Chcę:** Zalogować się w serwisie.
@@ -47,7 +24,7 @@ Wypełnienie pól formularza logowania i potwierdzenie wysłania danych do weryf
 
 Serwer aplikacyjny zapisuje w sesji informację o statusie rozpoznania użytkownika.
 
-# US 3
+# US 2
 **Jako:** Zalogowany użytkownik (członek, organizator).
 
 **Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
@@ -70,7 +47,7 @@ Przycisk w panelu sterowania użytkownika.
 
 Strona z nowym wydarzeniem jest dostępna dla wybranych użytkowników serwisu.
 
-# US 4
+# US 3
 **Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Przeglądać wszystkie wydarzenia.
@@ -93,7 +70,7 @@ Wejście na stronę z listą wydarzeń.
 
 Wyświetlone są wszystkie wydarzenia.
 
-# US 5
+# US 4
 **Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zapisać się na wydarzenie.
@@ -116,7 +93,7 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 
 Użytkownik jest zapisany na wydarzenie i dostaje maila z potwierdzeniem.
 
-# US 6
+# US 5
 **Jako:** Zalogowany użytkownik (członek, organizator).
 
 **Chcę:** Wygenerować plik excela z nazwą wydarzenia i listą zapisanych na nie osób.
@@ -138,6 +115,29 @@ Kliknięcie przycisku generowania pliku.
 **Warunki końcowe**
 
 Plik excela z odpowiednimi danymi został wygenerowany.
+
+# US 6
+**Jako:** Niezarejestrowany użytkownik.
+
+**Chcę:** Zarejestrować się w serwisie.
+
+**Aby:** Mieć możliwość logowania się potwierdzając swoją tożsamość.
+***
+**Warunki początkowe**
+
+Użytkownik nie posiada zarejestrowanego konta w serwisie.
+
+**Częstotliwość wykonania**
+
+Na początku do 5 razy dziennie, potem stopniowo coraz więcej, w najlepszym momencie około 20 razy dziennie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku do rejestracji nowego użytkownika.
+
+**Warunki końcowe**
+
+W bazie danych systemu istnieje wpis o nowym użytkowniku.
 
 # US 7
 **Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
