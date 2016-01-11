@@ -1,4 +1,4 @@
-User stories posortowane są według ich priorytetów. US o największym priorytecie ma indeks 1 (US1), natomiast najmniejszy priorytet ma US19.
+User stories posortowane są według ich priorytetów. US o największym priorytecie ma indeks 1 (US1), natomiast najmniejszy priorytet ma US20.
 
 # US 1
 **Jako:** Niezarejestrowany użytkownik.
@@ -48,7 +48,7 @@ Wypełnienie pól formularza logowania i potwierdzenie wysłania danych do weryf
 Serwer aplikacyjny zapisuje w sesji informację o statusie rozpoznania użytkownika.
 
 # US 3
-**Jako:** Zalogowany użytkownik - członek.
+**Jako:** Zalogowany użytkownik (członek, organizator).
 
 **Chcę:** Zawsze wystawiać darmowe wydarzenia prywatne.
 
@@ -114,9 +114,32 @@ Kliknięcie przycisku dołączenia do wydarzenia.
 
 **Warunki końcowe**
 
-Użytkownik jest zapisany na wydarzenie.
+Użytkownik jest zapisany na wydarzenie i dostaje maila z potwierdzeniem.
 
 # US 6
+**Jako:** Zalogowany użytkownik (członek, organizator).
+
+**Chcę:** Wygenerować plik excela z nazwą wydarzenia i listą zapisanych na nie osób.
+
+**Aby:** Mieć listę zapisanych na wydarzenie osób.
+***
+**Warunki początkowe**
+
+Zalogowany użytkownik nie posiada pliku excela z listą osób zapisanych na wydarzenie.
+
+**Częstotliwość wykonania**
+
+2 razy dziennie.
+
+**Wyzwalacz**
+
+Kliknięcie przycisku generowania pliku.
+
+**Warunki końcowe**
+
+Plik excela z odpowiednimi danymi został wygenerowany.
+
+# US 7
 **Jako:** Użytkownik serwisu (niezarejestrowany, niezalogowany, zalogowany, organizator, administrator, członek, uczestnik).
 
 **Chcę:** Definiować filtry wyświetlanych wydarzeń.
@@ -136,7 +159,7 @@ Kliknięcie przycisku definiowania filtru dla listy wydarzeń.
 
 Lista wyświetlanych wydarzeń zawiera tylko te pasujące do reguł filtru.
 
-# US 7
+# US 8
 **Jako:** Zalogowany użytkownik - organizator.
 
 **Chcę:** Utworzyć nowe płatne wydarzenie.
@@ -159,7 +182,7 @@ Przycisk w panelu sterowania organizatora.
 
 Strona z nowym wydarzeniem jest dostępna dla wszystkich użytkowników serwisu.
 
-# US 8
+# US 9
 **Jako:** Zalogowany użytkownik (uczestnik, członek).
 
 **Chcę:** Zapłacić za wydarzenie płatne.
@@ -182,7 +205,7 @@ Kliknięcie przycisku przenoszącego użytkownika do strony firmy zajmującej si
 
 Płatność jest potwierdzona, użytkownik ma zarezerwowane miejsce na wydarzenie.
 
-# US 9
+# US 10
 **Jako:** Zalogowany użytkownik (członek).
 
 **Chcę:** Odwołać bezpłatne wydarzenie.
@@ -205,7 +228,7 @@ Kliknięcie przycisku odwołania wydarzenia.
 
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
-# US 10
+# US 11
 **Jako:** Zalogowany użytkownik (organizator).
 
 **Chcę:** Anulować istniejące wydarzenie płatne.
@@ -228,7 +251,7 @@ Raz na dwa dni.
 
 Wydarzenie zostało odwołane, zapisanie na nie użytkownicy dostali powiadomienia o tym.
 
-# US 11
+# US 12
 **Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zrezygnować z wydarzenia płatnego przed upływem terminu rezygnacji (termin ten ustalony jest przez organizatora).
@@ -251,7 +274,7 @@ Kliknięcie przycisku rezygnacji z wydarzenia.
 
 Użytkownik nie bierze udziału w wydarzeniu.
 
-# US 12
+# US 13
 **Jako:** Zalogowany użytkownik (członek, uczestnik), który nie odzyskał pieniędzy w terminie, które organizator jest zobowiązany mu oddać.
 
 **Chcę:** Uzyskać kontakt do administratora systemu.
@@ -274,7 +297,7 @@ Wypełnienie odpowiedniego formularza i kliknięcie przycisku wysłania.
 
 Administrator dostaje odpowiednią wiadomość.
 
-# US 13
+# US 14
 **Jako:** Administrator
 
 **Chcę:** Potwierdzić rejestracje organizatora.
@@ -297,7 +320,7 @@ Wybranie zakładki z listą niezatwierdzonych formularzy rejestracyjnych.
 
 Administrator podejmuje decyzję, czy należy zatwierdzić rejestrację nowego organizatora w bazie danych.
 
-# US 14
+# US 15
 **Jako:** Zalogowany użytkownik (uczestnik, członek), który wziął udział w wydarzeniu, które odbyło się.
 
 **Chcę:** Ocenić wydarzenie.
@@ -320,7 +343,7 @@ Kliknięcie przycisku oceń organizatora.
 
 Opinia użytkownika na temat organizatora jest zapisana.
 
-# US 15
+# US 16
 **Jako:** Organizator.
 
 **Chcę:** Odpowiedzieć na komentarz użytkownika.
@@ -343,7 +366,7 @@ Przycisk koło danego komentarza komentarza.
 
 Komentarz organizatora znajduje się pod konkretnym komentarzem użytkownika i jest dostępny dla wszystkich innych użytkowników serwisu.
 
-# US 16
+# US 17
 **Jako:** Administrator
 
 **Chcę:** Usuwać komentarze użytkowników.
@@ -366,7 +389,7 @@ Naciśnięcie przycisku usunięcia przy liście komentarzy.
 
 Wybrany komentarz nie jest widoczny dla użytkowników serwisu.
 
-# US 17
+# US 18
 **Jako:** Administrator
 
 **Chcę:** Blokować konta użytkowników.
@@ -389,7 +412,7 @@ Wybranie odpowiedniej opcji z panelu sterowania administratora.
 
 Użytkownik zablokowany nie może podejmować żadnych działań związanych ze swoim kontem w serwisie.
 
-# US 18
+# US 19
 **Jako:** Zalogowany organizator wydarzenia.
 
 **Chcę:** Wysłać prośbę o unieważnienie oceny/komentarza do użytkownika.
@@ -412,7 +435,7 @@ Kliknięcie przycisku wysyłającego prośbę o unieważnienie oceny/komentarza.
 
 Użytkownik, który wystawił ocenę/komentarz dostaje prośbę o unieważnienie go.
 
-# US 19
+# US 20
 **Jako:** Zalogowany użytkownik (członek, uczestnik).
 
 **Chcę:** Zmienić status swojego konta na pozwalające dodawać płatne wydarzenia.
