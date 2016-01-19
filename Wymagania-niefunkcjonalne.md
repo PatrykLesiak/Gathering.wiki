@@ -1,6 +1,6 @@
 # Wymagania względem projektu
 
-* Terminarz zakończenia poszczególnych etapów pracy (zgodny z umieszczonym we [wprowadzeniu](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie))
+Terminarz zakończenia poszczególnych etapów pracy (zgodny z umieszczonym we [wprowadzeniu](https://github.com/PatrykLesiak/Gathering/wiki/Wprowadzenie))
 
 # Reguły biznesowe
 
